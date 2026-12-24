@@ -1,0 +1,5940 @@
+{
+  "801": {
+    "order_id": "801",
+    "customer": "Diya Menon",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 1,
+    "subtotal": 140.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 7.0,
+    "total": 147.0,
+    "prep_minutes": 6,
+    "eta_minutes": 13,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "No onions",
+    "created_at": "2026-12-10T13:47:17+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T13:56:17+05:30",
+    "ready_at": "2026-12-10T14:00:17+05:30",
+    "completed_at": "2026-12-10T14:02:17+05:30"
+  },
+  "802": {
+    "order_id": "802",
+    "customer": "Vikram Nair",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 1,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 4,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.16,
+      "Honey Chili Glaze": 0.06,
+      "Spice Mix": 0.01,
+      "Chicken Tikka": 0.72,
+      "Makhani Gravy": 0.72,
+      "Basmati Rice": 0.64,
+      "Butter": 0.08
+    },
+    "total_units": 5,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 2,
+    "subtotal": 1580.0,
+    "express_fee": 158.0,
+    "gst_percent": 5.0,
+    "tax_amount": 86.9,
+    "total": 1824.9,
+    "prep_minutes": 51,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-10T19:35:12+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T19:38:12+05:30",
+    "ready_at": "2026-12-10T20:00:12+05:30",
+    "completed_at": "2026-12-10T20:04:12+05:30"
+  },
+  "803": {
+    "order_id": "803",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      },
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 3,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02,
+      "Lotus Stem": 0.48,
+      "Honey Chili Glaze": 0.18,
+      "Spice Mix": 0.03
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 3,
+    "subtotal": 810.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 40.5,
+    "total": 850.5,
+    "prep_minutes": 24,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-10T12:54:22+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T13:02:22+05:30",
+    "ready_at": "2026-12-10T13:19:22+05:30",
+    "completed_at": "2026-12-10T13:26:22+05:30"
+  },
+  "804": {
+    "order_id": "804",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 2,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 2.0,
+      "Dark Chocolate": 0.16,
+      "Butter": 0.07,
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 4,
+    "subtotal": 890.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 44.5,
+    "total": 934.5,
+    "prep_minutes": 24,
+    "eta_minutes": 21,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-10T13:18:05+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T13:22:05+05:30",
+    "ready_at": "2026-12-10T13:39:05+05:30",
+    "completed_at": "2026-12-10T13:42:05+05:30"
+  },
+  "805": {
+    "order_id": "805",
+    "customer": "Diya Menon",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 2,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Chicken Tikka": 0.44,
+      "Mint Sauce": 0.06,
+      "Spice Mix": 0.03
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 5,
+    "subtotal": 1220.0,
+    "express_fee": 122.0,
+    "gst_percent": 5.0,
+    "tax_amount": 67.1,
+    "total": 1409.1,
+    "prep_minutes": 44,
+    "eta_minutes": 25,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "No onions",
+    "created_at": "2026-12-10T18:17:59+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-10T18:19:59+05:30"
+  },
+  "806": {
+    "order_id": "806",
+    "customer": "Zoya Khan",
+    "items": {
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.055,
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 6,
+    "subtotal": 680.0,
+    "express_fee": 68.0,
+    "gst_percent": 5.0,
+    "tax_amount": 37.4,
+    "total": 785.4,
+    "prep_minutes": 20,
+    "eta_minutes": 18,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-10T21:20:13+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T21:25:13+05:30",
+    "ready_at": "2026-12-10T21:38:13+05:30",
+    "completed_at": "2026-12-10T21:41:13+05:30"
+  },
+  "807": {
+    "order_id": "807",
+    "customer": "Ananya Rao",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 7,
+    "subtotal": 90.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 4.5,
+    "total": 94.5,
+    "prep_minutes": 4,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-10T20:55:07+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T21:05:07+05:30",
+    "ready_at": "2026-12-10T21:09:07+05:30",
+    "completed_at": "2026-12-10T21:15:07+05:30"
+  },
+  "808": {
+    "order_id": "808",
+    "customer": "Ishaan Verma",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 3,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.75,
+      "Coffee Powder": 0.06,
+      "Sugar": 0.09,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 8,
+    "subtotal": 420.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 21.0,
+    "total": 441.0,
+    "prep_minutes": 13,
+    "eta_minutes": 21,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-10T21:48:17+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T21:59:17+05:30",
+    "ready_at": "2026-12-10T22:09:17+05:30",
+    "completed_at": "2026-12-10T22:16:17+05:30"
+  },
+  "809": {
+    "order_id": "809",
+    "customer": "Rohan Sen",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 2,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 3,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 2,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 2.0,
+      "Dark Chocolate": 0.16,
+      "Butter": 0.07,
+      "Flatbread Base": 3.0,
+      "Wild Mushrooms": 0.36,
+      "Mozzarella": 0.27,
+      "Truffle Oil": 0.024,
+      "Chicken Tikka": 0.36,
+      "Makhani Gravy": 0.36,
+      "Basmati Rice": 0.32
+    },
+    "total_units": 7,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 9,
+    "subtotal": 2060.0,
+    "express_fee": 206.0,
+    "gst_percent": 5.0,
+    "tax_amount": 113.3,
+    "total": 2379.3,
+    "prep_minutes": 60,
+    "eta_minutes": 27,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-10T17:10:34+05:30",
+    "historical": true,
+    "started_at": "2026-12-10T17:15:34+05:30",
+    "ready_at": "2026-12-10T17:37:34+05:30",
+    "completed_at": "2026-12-10T17:39:34+05:30"
+  },
+  "810": {
+    "order_id": "810",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 10,
+    "subtotal": 750.0,
+    "express_fee": 75.0,
+    "gst_percent": 5.0,
+    "tax_amount": 41.25,
+    "total": 866.25,
+    "prep_minutes": 23,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "No onions",
+    "created_at": "2026-12-11T20:08:42+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T20:10:42+05:30",
+    "ready_at": "2026-12-11T20:27:42+05:30",
+    "completed_at": "2026-12-11T20:32:42+05:30"
+  },
+  "811": {
+    "order_id": "811",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 11,
+    "subtotal": 160.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 8.0,
+    "total": 168.0,
+    "prep_minutes": 8,
+    "eta_minutes": 7,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "",
+    "created_at": "2026-12-11T18:15:14+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-11T18:17:14+05:30"
+  },
+  "812": {
+    "order_id": "812",
+    "customer": "Karan Gill",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 1,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Lotus Stem": 0.16,
+      "Honey Chili Glaze": 0.06,
+      "Spice Mix": 0.01
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 12,
+    "subtotal": 860.0,
+    "express_fee": 86.0,
+    "gst_percent": 5.0,
+    "tax_amount": 47.3,
+    "total": 993.3,
+    "prep_minutes": 27,
+    "eta_minutes": 20,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-11T19:17:42+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T19:21:42+05:30",
+    "ready_at": "2026-12-11T19:37:42+05:30",
+    "completed_at": "2026-12-11T19:39:42+05:30"
+  },
+  "813": {
+    "order_id": "813",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 13,
+    "subtotal": 290.0,
+    "express_fee": 29.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.95,
+    "total": 334.95,
+    "prep_minutes": 12,
+    "eta_minutes": 8,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-11T18:55:46+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T18:56:46+05:30",
+    "ready_at": "2026-12-11T19:03:46+05:30",
+    "completed_at": "2026-12-11T19:06:46+05:30"
+  },
+  "814": {
+    "order_id": "814",
+    "customer": "Ananya Rao",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 14,
+    "subtotal": 210.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 10.5,
+    "total": 220.5,
+    "prep_minutes": 4,
+    "eta_minutes": 7,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-11T18:17:29+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T18:20:29+05:30",
+    "ready_at": "2026-12-11T18:24:29+05:30",
+    "completed_at": "2026-12-11T18:30:29+05:30"
+  },
+  "815": {
+    "order_id": "815",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 15,
+    "subtotal": 430.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 21.5,
+    "total": 451.5,
+    "prep_minutes": 15,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-11T21:10:26+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T21:20:26+05:30",
+    "ready_at": "2026-12-11T21:29:26+05:30",
+    "completed_at": "2026-12-11T21:36:26+05:30"
+  },
+  "816": {
+    "order_id": "816",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 16,
+    "subtotal": 470.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 23.5,
+    "total": 493.5,
+    "prep_minutes": 13,
+    "eta_minutes": 12,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-11T13:13:03+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T13:18:03+05:30",
+    "ready_at": "2026-12-11T13:25:03+05:30",
+    "completed_at": "2026-12-11T13:31:03+05:30"
+  },
+  "817": {
+    "order_id": "817",
+    "customer": "Meera Reddy",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 2,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 2.0,
+      "Veg Patty": 2.0,
+      "Cheese Slice": 2.0,
+      "Lettuce": 0.1
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 17,
+    "subtotal": 280.0,
+    "express_fee": 28.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.4,
+    "total": 323.4,
+    "prep_minutes": 12,
+    "eta_minutes": 11,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-11T19:43:55+05:30",
+    "historical": true,
+    "started_at": "2026-12-11T19:48:55+05:30",
+    "ready_at": "2026-12-11T19:54:55+05:30",
+    "completed_at": "2026-12-11T20:01:55+05:30"
+  },
+  "818": {
+    "order_id": "818",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 2,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Chicken Tikka": 0.44,
+      "Mint Sauce": 0.06,
+      "Spice Mix": 0.03
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 18,
+    "subtotal": 720.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 36.0,
+    "total": 756.0,
+    "prep_minutes": 30,
+    "eta_minutes": 21,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "",
+    "created_at": "2026-12-12T20:20:15+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-12T20:22:15+05:30"
+  },
+  "819": {
+    "order_id": "819",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 19,
+    "subtotal": 90.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 4.5,
+    "total": 94.5,
+    "prep_minutes": 4,
+    "eta_minutes": 11,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-12T13:22:56+05:30",
+    "historical": true,
+    "started_at": "2026-12-12T13:29:56+05:30",
+    "ready_at": "2026-12-12T13:33:56+05:30",
+    "completed_at": "2026-12-12T13:40:56+05:30"
+  },
+  "820": {
+    "order_id": "820",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 2,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.03,
+      "Burger Bun": 2.0,
+      "Veg Patty": 2.0,
+      "Cheese Slice": 2.0,
+      "Lettuce": 0.1
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 20,
+    "subtotal": 560.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 28.0,
+    "total": 588.0,
+    "prep_minutes": 24,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-12T21:19:59+05:30",
+    "historical": true,
+    "started_at": "2026-12-12T21:25:59+05:30",
+    "ready_at": "2026-12-12T21:43:59+05:30",
+    "completed_at": "2026-12-12T21:47:59+05:30"
+  },
+  "821": {
+    "order_id": "821",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 21,
+    "subtotal": 340.0,
+    "express_fee": 34.0,
+    "gst_percent": 5.0,
+    "tax_amount": 18.7,
+    "total": 392.7,
+    "prep_minutes": 11,
+    "eta_minutes": 9,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "No onions",
+    "created_at": "2026-12-12T22:54:03+05:30",
+    "historical": true,
+    "started_at": "2026-12-12T22:57:03+05:30",
+    "ready_at": "2026-12-12T23:03:03+05:30",
+    "completed_at": "2026-12-12T23:08:03+05:30"
+  },
+  "822": {
+    "order_id": "822",
+    "customer": "Siddharth Joshi",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 22,
+    "subtotal": 380.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 19.0,
+    "total": 399.0,
+    "prep_minutes": 17,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-12T11:04:56+05:30",
+    "historical": true,
+    "started_at": "2026-12-12T11:07:56+05:30",
+    "ready_at": "2026-12-12T11:20:56+05:30",
+    "completed_at": "2026-12-12T11:23:56+05:30"
+  },
+  "823": {
+    "order_id": "823",
+    "customer": "Siddharth Joshi",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 2,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 2.0,
+      "Dark Chocolate": 0.16,
+      "Butter": 0.03,
+      "Potato": 0.5,
+      "Spice Mix": 0.04
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 23,
+    "subtotal": 600.0,
+    "express_fee": 60.0,
+    "gst_percent": 5.0,
+    "tax_amount": 33.0,
+    "total": 693.0,
+    "prep_minutes": 16,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-13T21:26:39+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T21:30:39+05:30",
+    "ready_at": "2026-12-13T21:42:39+05:30",
+    "completed_at": "2026-12-13T21:49:39+05:30"
+  },
+  "824": {
+    "order_id": "824",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 24,
+    "subtotal": 600.0,
+    "express_fee": 60.0,
+    "gst_percent": 5.0,
+    "tax_amount": 33.0,
+    "total": 693.0,
+    "prep_minutes": 14,
+    "eta_minutes": 11,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-13T21:06:24+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-13T21:08:24+05:30"
+  },
+  "825": {
+    "order_id": "825",
+    "customer": "Karan Gill",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 2,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.4,
+      "Paneer": 0.18,
+      "Caramelized Onion": 0.12,
+      "Saffron Strands": 0.001,
+      "Mint Sauce": 0.06,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 25,
+    "subtotal": 880.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 44.0,
+    "total": 924.0,
+    "prep_minutes": 34,
+    "eta_minutes": 26,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-13T14:41:32+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T14:48:32+05:30",
+    "ready_at": "2026-12-13T15:07:32+05:30",
+    "completed_at": "2026-12-13T15:13:32+05:30"
+  },
+  "826": {
+    "order_id": "826",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Potato": 0.5,
+      "Spice Mix": 0.04,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 5,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 26,
+    "subtotal": 690.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 34.5,
+    "total": 724.5,
+    "prep_minutes": 26,
+    "eta_minutes": 23,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-13T21:27:38+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T21:33:38+05:30",
+    "ready_at": "2026-12-13T21:50:38+05:30",
+    "completed_at": "2026-12-13T21:52:38+05:30"
+  },
+  "827": {
+    "order_id": "827",
+    "customer": "Varun Chopra",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 27,
+    "subtotal": 450.0,
+    "express_fee": 45.0,
+    "gst_percent": 5.0,
+    "tax_amount": 24.75,
+    "total": 519.75,
+    "prep_minutes": 14,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-13T21:46:57+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T21:50:57+05:30",
+    "ready_at": "2026-12-13T22:00:57+05:30",
+    "completed_at": "2026-12-13T22:03:57+05:30"
+  },
+  "828": {
+    "order_id": "828",
+    "customer": "Arjun Desai",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 28,
+    "subtotal": 660.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 33.0,
+    "total": 693.0,
+    "prep_minutes": 21,
+    "eta_minutes": 26,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-13T19:00:19+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T19:10:19+05:30",
+    "ready_at": "2026-12-13T19:26:19+05:30",
+    "completed_at": "2026-12-13T19:33:19+05:30"
+  },
+  "829": {
+    "order_id": "829",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 29,
+    "subtotal": 300.0,
+    "express_fee": 30.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.5,
+    "total": 346.5,
+    "prep_minutes": 6,
+    "eta_minutes": 7,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-13T19:40:39+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-13T19:42:39+05:30"
+  },
+  "830": {
+    "order_id": "830",
+    "customer": "Karan Gill",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 1,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.16,
+      "Honey Chili Glaze": 0.06,
+      "Spice Mix": 0.01
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 30,
+    "subtotal": 220.0,
+    "express_fee": 22.0,
+    "gst_percent": 5.0,
+    "tax_amount": 12.1,
+    "total": 254.1,
+    "prep_minutes": 7,
+    "eta_minutes": 6,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-13T18:40:36+05:30",
+    "historical": true,
+    "started_at": "2026-12-13T18:41:36+05:30",
+    "ready_at": "2026-12-13T18:46:36+05:30",
+    "completed_at": "2026-12-13T18:48:36+05:30"
+  },
+  "831": {
+    "order_id": "831",
+    "customer": "Varun Chopra",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 31,
+    "subtotal": 210.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 10.5,
+    "total": 220.5,
+    "prep_minutes": 4,
+    "eta_minutes": 15,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-14T19:03:35+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T19:14:35+05:30",
+    "ready_at": "2026-12-14T19:18:35+05:30",
+    "completed_at": "2026-12-14T19:23:35+05:30"
+  },
+  "832": {
+    "order_id": "832",
+    "customer": "Rohan Sen",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 32,
+    "subtotal": 210.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 10.5,
+    "total": 220.5,
+    "prep_minutes": 4,
+    "eta_minutes": 11,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-14T22:28:57+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T22:35:57+05:30",
+    "ready_at": "2026-12-14T22:39:57+05:30",
+    "completed_at": "2026-12-14T22:45:57+05:30"
+  },
+  "833": {
+    "order_id": "833",
+    "customer": "Diya Menon",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 2,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.5,
+      "Coffee Powder": 0.04,
+      "Sugar": 0.06
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 33,
+    "subtotal": 220.0,
+    "express_fee": 22.0,
+    "gst_percent": 5.0,
+    "tax_amount": 12.1,
+    "total": 254.1,
+    "prep_minutes": 6,
+    "eta_minutes": 8,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-14T18:45:18+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T18:49:18+05:30",
+    "ready_at": "2026-12-14T18:53:18+05:30",
+    "completed_at": "2026-12-14T19:00:18+05:30"
+  },
+  "834": {
+    "order_id": "834",
+    "customer": "Ishaan Verma",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.5,
+      "Spice Mix": 0.04,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 34,
+    "subtotal": 520.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 26.0,
+    "total": 546.0,
+    "prep_minutes": 19,
+    "eta_minutes": 22,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-14T18:34:29+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T18:43:29+05:30",
+    "ready_at": "2026-12-14T18:56:29+05:30",
+    "completed_at": "2026-12-14T19:00:29+05:30"
+  },
+  "835": {
+    "order_id": "835",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 2,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.32,
+      "Honey Chili Glaze": 0.12,
+      "Spice Mix": 0.02,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 35,
+    "subtotal": 590.0,
+    "express_fee": 59.0,
+    "gst_percent": 5.0,
+    "tax_amount": 32.45,
+    "total": 681.45,
+    "prep_minutes": 17,
+    "eta_minutes": 15,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-14T21:53:26+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T21:57:26+05:30",
+    "ready_at": "2026-12-14T22:08:26+05:30",
+    "completed_at": "2026-12-14T22:15:26+05:30"
+  },
+  "836": {
+    "order_id": "836",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 36,
+    "subtotal": 530.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 26.5,
+    "total": 556.5,
+    "prep_minutes": 14,
+    "eta_minutes": 12,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-14T18:08:39+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T18:13:39+05:30",
+    "ready_at": "2026-12-14T18:20:39+05:30",
+    "completed_at": "2026-12-14T18:25:39+05:30"
+  },
+  "837": {
+    "order_id": "837",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 37,
+    "subtotal": 300.0,
+    "express_fee": 30.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.5,
+    "total": 346.5,
+    "prep_minutes": 6,
+    "eta_minutes": 7,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-14T16:48:56+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T16:51:56+05:30",
+    "ready_at": "2026-12-14T16:55:56+05:30",
+    "completed_at": "2026-12-14T16:57:56+05:30"
+  },
+  "838": {
+    "order_id": "838",
+    "customer": "Varun Chopra",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 38,
+    "subtotal": 140.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 7.0,
+    "total": 147.0,
+    "prep_minutes": 6,
+    "eta_minutes": 11,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-14T13:01:39+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T13:08:39+05:30",
+    "ready_at": "2026-12-14T13:12:39+05:30",
+    "completed_at": "2026-12-14T13:15:39+05:30"
+  },
+  "839": {
+    "order_id": "839",
+    "customer": "Varun Chopra",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 2,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.4,
+      "Paneer": 0.18,
+      "Caramelized Onion": 0.12,
+      "Saffron Strands": 0.001,
+      "Mint Sauce": 0.06,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 39,
+    "subtotal": 880.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 44.0,
+    "total": 924.0,
+    "prep_minutes": 34,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-14T21:19:06+05:30",
+    "historical": true,
+    "started_at": "2026-12-14T21:25:06+05:30",
+    "ready_at": "2026-12-14T21:44:06+05:30",
+    "completed_at": "2026-12-14T21:48:06+05:30"
+  },
+  "840": {
+    "order_id": "840",
+    "customer": "Zoya Khan",
+    "items": {
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 2,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.06,
+      "Chicken Tikka": 0.36,
+      "Makhani Gravy": 0.36,
+      "Basmati Rice": 0.32
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 40,
+    "subtotal": 810.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 40.5,
+    "total": 850.5,
+    "prep_minutes": 27,
+    "eta_minutes": 27,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-15T21:22:34+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T21:30:34+05:30",
+    "ready_at": "2026-12-15T21:49:34+05:30",
+    "completed_at": "2026-12-15T21:54:34+05:30"
+  },
+  "841": {
+    "order_id": "841",
+    "customer": "Tara Bhatia",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 41,
+    "subtotal": 510.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 25.5,
+    "total": 535.5,
+    "prep_minutes": 10,
+    "eta_minutes": 13,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-15T20:41:17+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T20:47:17+05:30",
+    "ready_at": "2026-12-15T20:54:17+05:30",
+    "completed_at": "2026-12-15T20:56:17+05:30"
+  },
+  "842": {
+    "order_id": "842",
+    "customer": "Diya Menon",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 2,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.5,
+      "Coffee Powder": 0.04,
+      "Sugar": 0.06,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 42,
+    "subtotal": 560.0,
+    "express_fee": 56.0,
+    "gst_percent": 5.0,
+    "tax_amount": 30.8,
+    "total": 646.8,
+    "prep_minutes": 17,
+    "eta_minutes": 15,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-15T20:36:39+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T20:39:39+05:30",
+    "ready_at": "2026-12-15T20:51:39+05:30",
+    "completed_at": "2026-12-15T20:57:39+05:30"
+  },
+  "843": {
+    "order_id": "843",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 2,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.32,
+      "Honey Chili Glaze": 0.12,
+      "Spice Mix": 0.035,
+      "Chicken Tikka": 0.4,
+      "Mint Sauce": 0.03,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 43,
+    "subtotal": 1070.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 53.5,
+    "total": 1123.5,
+    "prep_minutes": 37,
+    "eta_minutes": 30,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Less ice",
+    "created_at": "2026-12-15T20:31:35+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T20:39:35+05:30",
+    "ready_at": "2026-12-15T21:01:35+05:30",
+    "completed_at": "2026-12-15T21:07:35+05:30"
+  },
+  "844": {
+    "order_id": "844",
+    "customer": "Rohan Sen",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 2,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.5,
+      "Coffee Powder": 0.04,
+      "Sugar": 0.06,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 44,
+    "subtotal": 310.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.5,
+    "total": 325.5,
+    "prep_minutes": 10,
+    "eta_minutes": 11,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-15T19:22:44+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T19:27:44+05:30",
+    "ready_at": "2026-12-15T19:33:44+05:30",
+    "completed_at": "2026-12-15T19:40:44+05:30"
+  },
+  "845": {
+    "order_id": "845",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.001,
+      "Mint Sauce": 0.03,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Sugar": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 45,
+    "subtotal": 430.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 21.5,
+    "total": 451.5,
+    "prep_minutes": 15,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-15T19:48:33+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T19:53:33+05:30",
+    "ready_at": "2026-12-15T20:02:33+05:30",
+    "completed_at": "2026-12-15T20:04:33+05:30"
+  },
+  "846": {
+    "order_id": "846",
+    "customer": "Rohan Sen",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 3,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Milk": 0.75,
+      "Coffee Powder": 0.06,
+      "Sugar": 0.09
+    },
+    "total_units": 5,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 46,
+    "subtotal": 630.0,
+    "express_fee": 63.0,
+    "gst_percent": 5.0,
+    "tax_amount": 34.65,
+    "total": 727.65,
+    "prep_minutes": 23,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "No onions",
+    "created_at": "2026-12-15T22:40:55+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T22:41:55+05:30",
+    "ready_at": "2026-12-15T22:59:55+05:30",
+    "completed_at": "2026-12-15T23:04:55+05:30"
+  },
+  "847": {
+    "order_id": "847",
+    "customer": "Siddharth Joshi",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 47,
+    "subtotal": 320.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.0,
+    "total": 336.0,
+    "prep_minutes": 10,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-15T20:03:09+05:30",
+    "historical": true,
+    "started_at": "2026-12-15T20:12:09+05:30",
+    "ready_at": "2026-12-15T20:19:09+05:30",
+    "completed_at": "2026-12-15T20:25:09+05:30"
+  },
+  "848": {
+    "order_id": "848",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 2,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 3,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.44,
+      "Mint Sauce": 0.06,
+      "Spice Mix": 0.03,
+      "Flatbread Base": 3.0,
+      "Wild Mushrooms": 0.36,
+      "Mozzarella": 0.27,
+      "Truffle Oil": 0.024
+    },
+    "total_units": 5,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 48,
+    "subtotal": 1540.0,
+    "express_fee": 154.0,
+    "gst_percent": 5.0,
+    "tax_amount": 84.7,
+    "total": 1778.7,
+    "prep_minutes": 54,
+    "eta_minutes": 23,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-16T15:37:27+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T15:38:27+05:30",
+    "ready_at": "2026-12-16T16:00:27+05:30",
+    "completed_at": "2026-12-16T16:03:27+05:30"
+  },
+  "849": {
+    "order_id": "849",
+    "customer": "Meera Reddy",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 49,
+    "subtotal": 200.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 10.0,
+    "total": 210.0,
+    "prep_minutes": 7,
+    "eta_minutes": 12,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-16T11:28:44+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T11:35:44+05:30",
+    "ready_at": "2026-12-16T11:40:44+05:30",
+    "completed_at": "2026-12-16T11:47:44+05:30"
+  },
+  "850": {
+    "order_id": "850",
+    "customer": "Ishaan Verma",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 50,
+    "subtotal": 110.0,
+    "express_fee": 11.0,
+    "gst_percent": 5.0,
+    "tax_amount": 6.05,
+    "total": 127.05,
+    "prep_minutes": 3,
+    "eta_minutes": 9,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-16T13:14:41+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T13:19:41+05:30",
+    "ready_at": "2026-12-16T13:23:41+05:30",
+    "completed_at": "2026-12-16T13:29:41+05:30"
+  },
+  "851": {
+    "order_id": "851",
+    "customer": "Meera Reddy",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 51,
+    "subtotal": 430.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 21.5,
+    "total": 451.5,
+    "prep_minutes": 13,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-16T18:19:44+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T18:26:44+05:30",
+    "ready_at": "2026-12-16T18:33:44+05:30",
+    "completed_at": "2026-12-16T18:36:44+05:30"
+  },
+  "852": {
+    "order_id": "852",
+    "customer": "Rohan Sen",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 52,
+    "subtotal": 150.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 7.5,
+    "total": 157.5,
+    "prep_minutes": 3,
+    "eta_minutes": 9,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-16T20:17:36+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T20:22:36+05:30",
+    "ready_at": "2026-12-16T20:26:36+05:30",
+    "completed_at": "2026-12-16T20:31:36+05:30"
+  },
+  "853": {
+    "order_id": "853",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 3,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 2,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Milk": 0.75,
+      "Coffee Powder": 0.06,
+      "Sugar": 0.09,
+      "Lotus Stem": 0.32,
+      "Honey Chili Glaze": 0.12,
+      "Spice Mix": 0.02
+    },
+    "total_units": 6,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 53,
+    "subtotal": 980.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 49.0,
+    "total": 1029.0,
+    "prep_minutes": 27,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-16T16:21:20+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T16:29:20+05:30",
+    "ready_at": "2026-12-16T16:45:20+05:30",
+    "completed_at": "2026-12-16T16:47:20+05:30"
+  },
+  "854": {
+    "order_id": "854",
+    "customer": "Zoya Khan",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 54,
+    "subtotal": 340.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 17.0,
+    "total": 357.0,
+    "prep_minutes": 11,
+    "eta_minutes": 9,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-16T21:29:26+05:30",
+    "historical": true,
+    "started_at": "2026-12-16T21:32:26+05:30",
+    "ready_at": "2026-12-16T21:38:26+05:30",
+    "completed_at": "2026-12-16T21:44:26+05:30"
+  },
+  "855": {
+    "order_id": "855",
+    "customer": "Zoya Khan",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.5,
+      "Spice Mix": 0.04
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 55,
+    "subtotal": 180.0,
+    "express_fee": 18.0,
+    "gst_percent": 5.0,
+    "tax_amount": 9.9,
+    "total": 207.9,
+    "prep_minutes": 8,
+    "eta_minutes": 6,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Less ice",
+    "created_at": "2026-12-17T19:01:40+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T19:02:40+05:30",
+    "ready_at": "2026-12-17T19:07:40+05:30",
+    "completed_at": "2026-12-17T19:09:40+05:30"
+  },
+  "856": {
+    "order_id": "856",
+    "customer": "Karan Gill",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 2,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.36,
+      "Makhani Gravy": 0.36,
+      "Basmati Rice": 0.32,
+      "Butter": 0.04
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 56,
+    "subtotal": 680.0,
+    "express_fee": 68.0,
+    "gst_percent": 5.0,
+    "tax_amount": 37.4,
+    "total": 785.4,
+    "prep_minutes": 22,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-17T14:45:17+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T14:47:17+05:30",
+    "ready_at": "2026-12-17T15:04:17+05:30",
+    "completed_at": "2026-12-17T15:08:17+05:30"
+  },
+  "857": {
+    "order_id": "857",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 3,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.75,
+      "Coffee Powder": 0.06,
+      "Sugar": 0.09,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 57,
+    "subtotal": 650.0,
+    "express_fee": 65.0,
+    "gst_percent": 5.0,
+    "tax_amount": 35.75,
+    "total": 750.75,
+    "prep_minutes": 19,
+    "eta_minutes": 15,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-17T19:52:00+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T19:55:00+05:30",
+    "ready_at": "2026-12-17T20:07:00+05:30",
+    "completed_at": "2026-12-17T20:13:00+05:30"
+  },
+  "858": {
+    "order_id": "858",
+    "customer": "Zoya Khan",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 58,
+    "subtotal": 390.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 19.5,
+    "total": 409.5,
+    "prep_minutes": 10,
+    "eta_minutes": 17,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-17T21:44:15+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T21:53:15+05:30",
+    "ready_at": "2026-12-17T22:01:15+05:30",
+    "completed_at": "2026-12-17T22:08:15+05:30"
+  },
+  "859": {
+    "order_id": "859",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 3,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.075,
+      "Chicken Tikka": 0.54,
+      "Makhani Gravy": 0.54,
+      "Basmati Rice": 0.48
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 59,
+    "subtotal": 1230.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 61.5,
+    "total": 1291.5,
+    "prep_minutes": 37,
+    "eta_minutes": 32,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Less ice",
+    "created_at": "2026-12-17T13:37:21+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T13:47:21+05:30",
+    "ready_at": "2026-12-17T14:09:21+05:30",
+    "completed_at": "2026-12-17T14:13:21+05:30"
+  },
+  "860": {
+    "order_id": "860",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.06,
+      "Chicken Tikka": 0.22,
+      "Spice Mix": 0.015
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 60,
+    "subtotal": 1210.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 60.5,
+    "total": 1270.5,
+    "prep_minutes": 44,
+    "eta_minutes": 29,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-17T12:21:54+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T12:28:54+05:30",
+    "ready_at": "2026-12-17T12:50:54+05:30",
+    "completed_at": "2026-12-17T12:57:54+05:30"
+  },
+  "861": {
+    "order_id": "861",
+    "customer": "Karan Gill",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 61,
+    "subtotal": 90.0,
+    "express_fee": 9.0,
+    "gst_percent": 5.0,
+    "tax_amount": 4.95,
+    "total": 103.95,
+    "prep_minutes": 4,
+    "eta_minutes": 5,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-17T20:45:55+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T20:46:55+05:30",
+    "ready_at": "2026-12-17T20:50:55+05:30",
+    "completed_at": "2026-12-17T20:54:55+05:30"
+  },
+  "862": {
+    "order_id": "862",
+    "customer": "Ananya Rao",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 2,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Tart Shell": 2.0,
+      "Dark Chocolate": 0.16,
+      "Butter": 0.03
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 62,
+    "subtotal": 670.0,
+    "express_fee": 67.0,
+    "gst_percent": 5.0,
+    "tax_amount": 36.85,
+    "total": 773.85,
+    "prep_minutes": 20,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-17T19:36:43+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T19:39:43+05:30",
+    "ready_at": "2026-12-17T19:52:43+05:30",
+    "completed_at": "2026-12-17T19:59:43+05:30"
+  },
+  "863": {
+    "order_id": "863",
+    "customer": "Vikram Nair",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 63,
+    "subtotal": 430.0,
+    "express_fee": 43.0,
+    "gst_percent": 5.0,
+    "tax_amount": 23.65,
+    "total": 496.65,
+    "prep_minutes": 13,
+    "eta_minutes": 13,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-17T20:10:04+05:30",
+    "historical": true,
+    "started_at": "2026-12-17T20:12:04+05:30",
+    "ready_at": "2026-12-17T20:23:04+05:30",
+    "completed_at": "2026-12-17T20:28:04+05:30"
+  },
+  "864": {
+    "order_id": "864",
+    "customer": "Rohan Sen",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.06,
+      "Chicken Tikka": 0.22,
+      "Spice Mix": 0.015
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 64,
+    "subtotal": 570.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 28.5,
+    "total": 598.5,
+    "prep_minutes": 24,
+    "eta_minutes": 22,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-18T16:18:44+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T16:21:44+05:30",
+    "ready_at": "2026-12-18T16:40:44+05:30",
+    "completed_at": "2026-12-18T16:47:44+05:30"
+  },
+  "865": {
+    "order_id": "865",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 3,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.66,
+      "Mint Sauce": 0.09,
+      "Spice Mix": 0.045
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 65,
+    "subtotal": 870.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 43.5,
+    "total": 913.5,
+    "prep_minutes": 36,
+    "eta_minutes": 26,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-18T21:38:51+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T21:42:51+05:30",
+    "ready_at": "2026-12-18T22:04:51+05:30",
+    "completed_at": "2026-12-18T22:11:51+05:30"
+  },
+  "866": {
+    "order_id": "866",
+    "customer": "Rohan Sen",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.05,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 66,
+    "subtotal": 400.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 20.0,
+    "total": 420.0,
+    "prep_minutes": 12,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-18T18:37:23+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T18:44:23+05:30",
+    "ready_at": "2026-12-18T18:53:23+05:30",
+    "completed_at": "2026-12-18T18:57:23+05:30"
+  },
+  "867": {
+    "order_id": "867",
+    "customer": "Ananya Rao",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 67,
+    "subtotal": 310.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.5,
+    "total": 325.5,
+    "prep_minutes": 11,
+    "eta_minutes": 18,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "No onions",
+    "created_at": "2026-12-18T21:51:07+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T22:02:07+05:30",
+    "ready_at": "2026-12-18T22:09:07+05:30",
+    "completed_at": "2026-12-18T22:14:07+05:30"
+  },
+  "868": {
+    "order_id": "868",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.02,
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 68,
+    "subtotal": 530.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 26.5,
+    "total": 556.5,
+    "prep_minutes": 20,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Less ice",
+    "created_at": "2026-12-18T13:23:43+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T13:31:43+05:30",
+    "ready_at": "2026-12-18T13:47:43+05:30",
+    "completed_at": "2026-12-18T13:50:43+05:30"
+  },
+  "869": {
+    "order_id": "869",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 69,
+    "subtotal": 280.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 14.0,
+    "total": 294.0,
+    "prep_minutes": 12,
+    "eta_minutes": 18,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "No onions",
+    "created_at": "2026-12-18T15:26:07+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T15:37:07+05:30",
+    "ready_at": "2026-12-18T15:44:07+05:30",
+    "completed_at": "2026-12-18T15:49:07+05:30"
+  },
+  "870": {
+    "order_id": "870",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 3,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Chicken Tikka": 0.54,
+      "Makhani Gravy": 0.54,
+      "Basmati Rice": 0.48,
+      "Butter": 0.06
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 70,
+    "subtotal": 1160.0,
+    "express_fee": 116.0,
+    "gst_percent": 5.0,
+    "tax_amount": 63.8,
+    "total": 1339.8,
+    "prep_minutes": 39,
+    "eta_minutes": 26,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-18T20:09:56+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T20:13:56+05:30",
+    "ready_at": "2026-12-18T20:35:56+05:30",
+    "completed_at": "2026-12-18T20:38:56+05:30"
+  },
+  "871": {
+    "order_id": "871",
+    "customer": "Siddharth Joshi",
+    "items": {
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.02,
+      "Potato": 0.5,
+      "Spice Mix": 0.04
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 71,
+    "subtotal": 310.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.5,
+    "total": 325.5,
+    "prep_minutes": 13,
+    "eta_minutes": 10,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-18T17:57:41+05:30",
+    "historical": true,
+    "started_at": "2026-12-18T18:00:41+05:30",
+    "ready_at": "2026-12-18T18:07:41+05:30",
+    "completed_at": "2026-12-18T18:11:41+05:30"
+  },
+  "872": {
+    "order_id": "872",
+    "customer": "Zoya Khan",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 2,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Mango Pulp": 0.28,
+      "Yogurt": 0.36,
+      "Saffron Strands": 0.001,
+      "Sugar": 0.04
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 72,
+    "subtotal": 620.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 31.0,
+    "total": 651.0,
+    "prep_minutes": 16,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-19T13:53:48+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T14:00:48+05:30",
+    "ready_at": "2026-12-19T14:12:48+05:30",
+    "completed_at": "2026-12-19T14:15:48+05:30"
+  },
+  "873": {
+    "order_id": "873",
+    "customer": "Karan Gill",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 2,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.3,
+      "Tortilla": 2.0,
+      "Mint Sauce": 0.06
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 73,
+    "subtotal": 320.0,
+    "express_fee": 32.0,
+    "gst_percent": 5.0,
+    "tax_amount": 17.6,
+    "total": 369.6,
+    "prep_minutes": 16,
+    "eta_minutes": 12,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-19T13:42:55+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T13:44:55+05:30",
+    "ready_at": "2026-12-19T13:54:55+05:30",
+    "completed_at": "2026-12-19T13:57:55+05:30"
+  },
+  "874": {
+    "order_id": "874",
+    "customer": "Ananya Rao",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 74,
+    "subtotal": 660.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 33.0,
+    "total": 693.0,
+    "prep_minutes": 21,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-19T12:28:49+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T12:39:49+05:30",
+    "ready_at": "2026-12-19T12:52:49+05:30",
+    "completed_at": "2026-12-19T12:59:49+05:30"
+  },
+  "875": {
+    "order_id": "875",
+    "customer": "Varun Chopra",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 1,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.16,
+      "Honey Chili Glaze": 0.06,
+      "Spice Mix": 0.01
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 75,
+    "subtotal": 220.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 11.0,
+    "total": 231.0,
+    "prep_minutes": 7,
+    "eta_minutes": 9,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-19T21:27:43+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T21:32:43+05:30",
+    "ready_at": "2026-12-19T21:36:43+05:30",
+    "completed_at": "2026-12-19T21:40:43+05:30"
+  },
+  "876": {
+    "order_id": "876",
+    "customer": "Karan Gill",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 2,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Burger Bun": 2.0,
+      "Veg Patty": 2.0,
+      "Cheese Slice": 2.0,
+      "Lettuce": 0.1
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 76,
+    "subtotal": 600.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 30.0,
+    "total": 630.0,
+    "prep_minutes": 22,
+    "eta_minutes": 20,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-19T23:33:18+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T23:39:18+05:30",
+    "ready_at": "2026-12-19T23:53:18+05:30",
+    "completed_at": "2026-12-19T23:56:18+05:30"
+  },
+  "877": {
+    "order_id": "877",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 77,
+    "subtotal": 340.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 17.0,
+    "total": 357.0,
+    "prep_minutes": 11,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-19T18:26:46+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T18:36:46+05:30",
+    "ready_at": "2026-12-19T18:42:46+05:30",
+    "completed_at": "2026-12-19T18:44:46+05:30"
+  },
+  "878": {
+    "order_id": "878",
+    "customer": "Karan Gill",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 3,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.45,
+      "Tortilla": 3.0,
+      "Mint Sauce": 0.09
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 78,
+    "subtotal": 480.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 24.0,
+    "total": 504.0,
+    "prep_minutes": 24,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-19T20:23:51+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T20:32:51+05:30",
+    "ready_at": "2026-12-19T20:47:51+05:30",
+    "completed_at": "2026-12-19T20:54:51+05:30"
+  },
+  "879": {
+    "order_id": "879",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.035,
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 79,
+    "subtotal": 380.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 19.0,
+    "total": 399.0,
+    "prep_minutes": 16,
+    "eta_minutes": 18,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "No onions",
+    "created_at": "2026-12-19T19:22:06+05:30",
+    "historical": true,
+    "started_at": "2026-12-19T19:29:06+05:30",
+    "ready_at": "2026-12-19T19:40:06+05:30",
+    "completed_at": "2026-12-19T19:45:06+05:30"
+  },
+  "880": {
+    "order_id": "880",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 80,
+    "subtotal": 410.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 20.5,
+    "total": 430.5,
+    "prep_minutes": 11,
+    "eta_minutes": 12,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-20T12:17:44+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T12:21:44+05:30",
+    "ready_at": "2026-12-20T12:29:44+05:30",
+    "completed_at": "2026-12-20T12:32:44+05:30"
+  },
+  "881": {
+    "order_id": "881",
+    "customer": "Karan Gill",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      },
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02,
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 81,
+    "subtotal": 630.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 31.5,
+    "total": 661.5,
+    "prep_minutes": 21,
+    "eta_minutes": 23,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-20T16:23:19+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T16:32:19+05:30",
+    "ready_at": "2026-12-20T16:46:19+05:30",
+    "completed_at": "2026-12-20T16:51:19+05:30"
+  },
+  "882": {
+    "order_id": "882",
+    "customer": "Ishaan Verma",
+    "items": {
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03,
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 82,
+    "subtotal": 400.0,
+    "express_fee": 40.0,
+    "gst_percent": 5.0,
+    "tax_amount": 22.0,
+    "total": 462.0,
+    "prep_minutes": 15,
+    "eta_minutes": 13,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-20T20:07:22+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T20:12:22+05:30",
+    "ready_at": "2026-12-20T20:20:22+05:30",
+    "completed_at": "2026-12-20T20:23:22+05:30"
+  },
+  "883": {
+    "order_id": "883",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 83,
+    "subtotal": 310.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.5,
+    "total": 325.5,
+    "prep_minutes": 11,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-20T13:16:18+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T13:24:18+05:30",
+    "ready_at": "2026-12-20T13:30:18+05:30",
+    "completed_at": "2026-12-20T13:37:18+05:30"
+  },
+  "884": {
+    "order_id": "884",
+    "customer": "Priya Iyer",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 2,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.36,
+      "Makhani Gravy": 0.36,
+      "Basmati Rice": 0.32,
+      "Butter": 0.04
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 84,
+    "subtotal": 680.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 34.0,
+    "total": 714.0,
+    "prep_minutes": 22,
+    "eta_minutes": 22,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-20T18:04:55+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T18:09:55+05:30",
+    "ready_at": "2026-12-20T18:26:55+05:30",
+    "completed_at": "2026-12-20T18:32:55+05:30"
+  },
+  "885": {
+    "order_id": "885",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 2,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 2,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.36,
+      "Makhani Gravy": 0.36,
+      "Basmati Rice": 0.32,
+      "Butter": 0.04,
+      "Paneer": 0.3,
+      "Tortilla": 2.0,
+      "Mint Sauce": 0.06
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 85,
+    "subtotal": 1000.0,
+    "express_fee": 100.0,
+    "gst_percent": 5.0,
+    "tax_amount": 55.0,
+    "total": 1155.0,
+    "prep_minutes": 38,
+    "eta_minutes": 23,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-20T18:06:15+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T18:07:15+05:30",
+    "ready_at": "2026-12-20T18:29:15+05:30",
+    "completed_at": "2026-12-20T18:31:15+05:30"
+  },
+  "886": {
+    "order_id": "886",
+    "customer": "Rohan Sen",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 2,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 2.0,
+      "Veg Patty": 2.0,
+      "Cheese Slice": 2.0,
+      "Lettuce": 0.1
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 86,
+    "subtotal": 280.0,
+    "express_fee": 28.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.4,
+    "total": 323.4,
+    "prep_minutes": 12,
+    "eta_minutes": 8,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-20T16:46:52+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T16:47:52+05:30",
+    "ready_at": "2026-12-20T16:54:52+05:30",
+    "completed_at": "2026-12-20T17:01:52+05:30"
+  },
+  "887": {
+    "order_id": "887",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 3,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Chicken Tikka": 0.66,
+      "Mint Sauce": 0.12,
+      "Spice Mix": 0.045,
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005
+    },
+    "total_units": 5,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 87,
+    "subtotal": 1360.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 68.0,
+    "total": 1428.0,
+    "prep_minutes": 52,
+    "eta_minutes": 29,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "No onions",
+    "created_at": "2026-12-20T19:37:28+05:30",
+    "historical": true,
+    "started_at": "2026-12-20T19:44:28+05:30",
+    "ready_at": "2026-12-20T20:06:28+05:30",
+    "completed_at": "2026-12-20T20:12:28+05:30"
+  },
+  "888": {
+    "order_id": "888",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 88,
+    "subtotal": 150.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 7.5,
+    "total": 157.5,
+    "prep_minutes": 3,
+    "eta_minutes": 15,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-21T15:28:02+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T15:39:02+05:30",
+    "ready_at": "2026-12-21T15:43:02+05:30",
+    "completed_at": "2026-12-21T15:49:02+05:30"
+  },
+  "889": {
+    "order_id": "889",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 89,
+    "subtotal": 320.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.0,
+    "total": 336.0,
+    "prep_minutes": 10,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-21T22:36:41+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T22:44:41+05:30",
+    "ready_at": "2026-12-21T22:52:41+05:30",
+    "completed_at": "2026-12-21T22:54:41+05:30"
+  },
+  "890": {
+    "order_id": "890",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 90,
+    "subtotal": 770.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 38.5,
+    "total": 808.5,
+    "prep_minutes": 25,
+    "eta_minutes": 22,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-21T14:28:28+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T14:31:28+05:30",
+    "ready_at": "2026-12-21T14:50:28+05:30",
+    "completed_at": "2026-12-21T14:57:28+05:30"
+  },
+  "891": {
+    "order_id": "891",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M109": {
+        "name": "Crispy Lotus Stem Honey Chili",
+        "quantity": 2,
+        "unit_price": 220.0,
+        "prep_time": 7,
+        "recipe": {
+          "Lotus Stem": 0.16,
+          "Honey Chili Glaze": 0.06,
+          "Spice Mix": 0.01
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 2,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Lotus Stem": 0.32,
+      "Honey Chili Glaze": 0.12,
+      "Spice Mix": 0.05,
+      "Chicken Tikka": 0.44,
+      "Mint Sauce": 0.06
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 91,
+    "subtotal": 1020.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 51.0,
+    "total": 1071.0,
+    "prep_minutes": 38,
+    "eta_minutes": 27,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "No onions",
+    "created_at": "2026-12-21T12:43:24+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T12:48:24+05:30",
+    "ready_at": "2026-12-21T13:10:24+05:30",
+    "completed_at": "2026-12-21T13:14:24+05:30"
+  },
+  "892": {
+    "order_id": "892",
+    "customer": "Karan Gill",
+    "items": {
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 92,
+    "subtotal": 400.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 20.0,
+    "total": 420.0,
+    "prep_minutes": 15,
+    "eta_minutes": 19,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-21T20:05:19+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T20:16:19+05:30",
+    "ready_at": "2026-12-21T20:24:19+05:30",
+    "completed_at": "2026-12-21T20:31:19+05:30"
+  },
+  "893": {
+    "order_id": "893",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 3,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Mango Pulp": 0.42,
+      "Yogurt": 0.54,
+      "Saffron Strands": 0.0015,
+      "Sugar": 0.06,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 93,
+    "subtotal": 540.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 27.0,
+    "total": 567.0,
+    "prep_minutes": 13,
+    "eta_minutes": 21,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Less ice",
+    "created_at": "2026-12-21T16:11:13+05:30",
+    "historical": true,
+    "started_at": "2026-12-21T16:22:13+05:30",
+    "ready_at": "2026-12-21T16:32:13+05:30",
+    "completed_at": "2026-12-21T16:39:13+05:30"
+  },
+  "894": {
+    "order_id": "894",
+    "customer": "Siddharth Joshi",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.5,
+      "Spice Mix": 0.04
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 94,
+    "subtotal": 180.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 9.0,
+    "total": 189.0,
+    "prep_minutes": 8,
+    "eta_minutes": 8,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "No onions",
+    "created_at": "2026-12-22T21:39:08+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T21:42:08+05:30",
+    "ready_at": "2026-12-22T21:47:08+05:30",
+    "completed_at": "2026-12-22T21:54:08+05:30"
+  },
+  "895": {
+    "order_id": "895",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 95,
+    "subtotal": 750.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 37.5,
+    "total": 787.5,
+    "prep_minutes": 23,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "",
+    "created_at": "2026-12-22T14:47:50+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T14:57:50+05:30",
+    "ready_at": "2026-12-22T15:12:50+05:30",
+    "completed_at": "2026-12-22T15:16:50+05:30"
+  },
+  "896": {
+    "order_id": "896",
+    "customer": "Vikram Nair",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 1,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 96,
+    "subtotal": 90.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 4.5,
+    "total": 94.5,
+    "prep_minutes": 4,
+    "eta_minutes": 8,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "",
+    "created_at": "2026-12-22T21:51:38+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T21:55:38+05:30",
+    "ready_at": "2026-12-22T21:59:38+05:30",
+    "completed_at": "2026-12-22T22:05:38+05:30"
+  },
+  "897": {
+    "order_id": "897",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.36,
+      "Butter": 0.02,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.03,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 4,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 97,
+    "subtotal": 850.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 42.5,
+    "total": 892.5,
+    "prep_minutes": 33,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-22T20:17:28+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T20:21:28+05:30",
+    "ready_at": "2026-12-22T20:42:28+05:30",
+    "completed_at": "2026-12-22T20:44:28+05:30"
+  },
+  "898": {
+    "order_id": "898",
+    "customer": "Riya Kapoor",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 2,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.3,
+      "Tortilla": 2.0,
+      "Mint Sauce": 0.06
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 98,
+    "subtotal": 320.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.0,
+    "total": 336.0,
+    "prep_minutes": 16,
+    "eta_minutes": 20,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-22T20:21:50+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T20:31:50+05:30",
+    "ready_at": "2026-12-22T20:41:50+05:30",
+    "completed_at": "2026-12-22T20:43:50+05:30"
+  },
+  "899": {
+    "order_id": "899",
+    "customer": "Aditi Sharma",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02,
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    },
+    "total_units": 4,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 99,
+    "subtotal": 900.0,
+    "express_fee": 90.0,
+    "gst_percent": 5.0,
+    "tax_amount": 49.5,
+    "total": 1039.5,
+    "prep_minutes": 28,
+    "eta_minutes": 24,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Less ice",
+    "created_at": "2026-12-22T13:09:35+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T13:13:35+05:30",
+    "ready_at": "2026-12-22T13:33:35+05:30",
+    "completed_at": "2026-12-22T13:35:35+05:30"
+  },
+  "900": {
+    "order_id": "900",
+    "customer": "Nikhil Gupta",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 1,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 100,
+    "subtotal": 430.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 21.5,
+    "total": 451.5,
+    "prep_minutes": 15,
+    "eta_minutes": 21,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "Extra spicy please",
+    "created_at": "2026-12-22T13:27:00+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T13:38:00+05:30",
+    "ready_at": "2026-12-22T13:48:00+05:30",
+    "completed_at": "2026-12-22T13:54:00+05:30"
+  },
+  "901": {
+    "order_id": "901",
+    "customer": "Neha Kulkarni",
+    "items": {
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Bread": 2.0,
+      "Cheese Slice": 1.0,
+      "Butter": 0.02,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 101,
+    "subtotal": 280.0,
+    "express_fee": 28.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.4,
+    "total": 323.4,
+    "prep_minutes": 8,
+    "eta_minutes": 7,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-22T21:02:40+05:30",
+    "historical": true,
+    "started_at": "2026-12-22T21:03:40+05:30",
+    "ready_at": "2026-12-22T21:09:40+05:30",
+    "completed_at": "2026-12-22T21:16:40+05:30"
+  },
+  "902": {
+    "order_id": "902",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M112": {
+        "name": "Hyderabadi Dum Veg Biryani",
+        "quantity": 1,
+        "unit_price": 280.0,
+        "prep_time": 12,
+        "recipe": {
+          "Basmati Rice": 0.2,
+          "Paneer": 0.09,
+          "Caramelized Onion": 0.06,
+          "Saffron Strands": 0.0005,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.4,
+      "Mint Sauce": 0.06,
+      "Spice Mix": 0.015,
+      "Basmati Rice": 0.36,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Makhani Gravy": 0.18,
+      "Butter": 0.02
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 102,
+    "subtotal": 910.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 45.5,
+    "total": 955.5,
+    "prep_minutes": 35,
+    "eta_minutes": 25,
+    "status": "Cancelled",
+    "station": null,
+    "notes": "",
+    "created_at": "2026-12-23T16:39:58+05:30",
+    "historical": true,
+    "cancelled_at": "2026-12-23T16:41:58+05:30"
+  },
+  "903": {
+    "order_id": "903",
+    "customer": "Karan Gill",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 2,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.09,
+      "Chicken Tikka": 0.44,
+      "Spice Mix": 0.03
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 103,
+    "subtotal": 740.0,
+    "express_fee": 74.0,
+    "gst_percent": 5.0,
+    "tax_amount": 40.7,
+    "total": 854.7,
+    "prep_minutes": 32,
+    "eta_minutes": 21,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Less ice",
+    "created_at": "2026-12-23T15:04:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T15:07:58+05:30",
+    "ready_at": "2026-12-23T15:25:58+05:30",
+    "completed_at": "2026-12-23T15:29:58+05:30"
+  },
+  "904": {
+    "order_id": "904",
+    "customer": "Vikram Nair",
+    "items": {
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 2,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      }
+    },
+    "ingredients_used": {
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.05,
+      "Tart Shell": 2.0,
+      "Dark Chocolate": 0.16
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 104,
+    "subtotal": 760.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 38.0,
+    "total": 798.0,
+    "prep_minutes": 19,
+    "eta_minutes": 18,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-23T16:36:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T16:41:58+05:30",
+    "ready_at": "2026-12-23T16:54:58+05:30",
+    "completed_at": "2026-12-23T16:58:58+05:30"
+  },
+  "905": {
+    "order_id": "905",
+    "customer": "Sana Sheikh",
+    "items": {
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 3,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Potato": 0.5,
+      "Spice Mix": 0.04,
+      "Chicken Tikka": 0.54,
+      "Makhani Gravy": 0.54,
+      "Basmati Rice": 0.48,
+      "Butter": 0.06
+    },
+    "total_units": 5,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 105,
+    "subtotal": 1200.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 60.0,
+    "total": 1260.0,
+    "prep_minutes": 41,
+    "eta_minutes": 25,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "No onions",
+    "created_at": "2026-12-23T14:49:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T14:52:58+05:30",
+    "ready_at": "2026-12-23T15:14:58+05:30",
+    "completed_at": "2026-12-23T15:21:58+05:30"
+  },
+  "906": {
+    "order_id": "906",
+    "customer": "Kabir Mehta",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 2,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 2.0,
+      "Wild Mushrooms": 0.24,
+      "Mozzarella": 0.18,
+      "Truffle Oil": 0.016
+    },
+    "total_units": 2,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 106,
+    "subtotal": 640.0,
+    "express_fee": 64.0,
+    "gst_percent": 5.0,
+    "tax_amount": 35.2,
+    "total": 739.2,
+    "prep_minutes": 20,
+    "eta_minutes": 16,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "Less ice",
+    "created_at": "2026-12-23T17:16:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T17:19:58+05:30",
+    "ready_at": "2026-12-23T17:32:58+05:30",
+    "completed_at": "2026-12-23T17:38:58+05:30"
+  },
+  "907": {
+    "order_id": "907",
+    "customer": "Tara Bhatia",
+    "items": {
+      "M107": {
+        "name": "Truffle Mushroom Flatbread",
+        "quantity": 1,
+        "unit_price": 320.0,
+        "prep_time": 10,
+        "recipe": {
+          "Flatbread Base": 1,
+          "Wild Mushrooms": 0.12,
+          "Mozzarella": 0.09,
+          "Truffle Oil": 0.008
+        }
+      },
+      "M106": {
+        "name": "Charred Butter Chicken Bowl",
+        "quantity": 1,
+        "unit_price": 340.0,
+        "prep_time": 11,
+        "recipe": {
+          "Chicken Tikka": 0.18,
+          "Makhani Gravy": 0.18,
+          "Basmati Rice": 0.16,
+          "Butter": 0.02
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 1,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Flatbread Base": 1.0,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008,
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.04,
+      "Bread": 2.0,
+      "Cheese Slice": 1.0
+    },
+    "total_units": 3,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 107,
+    "subtotal": 790.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 39.5,
+    "total": 829.5,
+    "prep_minutes": 26,
+    "eta_minutes": 30,
+    "status": "Completed",
+    "station": "Station 3",
+    "notes": "Less ice",
+    "created_at": "2026-12-23T15:30:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T15:39:58+05:30",
+    "ready_at": "2026-12-23T16:00:58+05:30",
+    "completed_at": "2026-12-23T16:02:58+05:30"
+  },
+  "908": {
+    "order_id": "908",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05
+    },
+    "total_units": 1,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 108,
+    "subtotal": 140.0,
+    "express_fee": 14.0,
+    "gst_percent": 5.0,
+    "tax_amount": 7.7,
+    "total": 161.7,
+    "prep_minutes": 6,
+    "eta_minutes": 5,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "No onions",
+    "created_at": "2026-12-23T15:18:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T15:19:58+05:30",
+    "ready_at": "2026-12-23T15:23:58+05:30",
+    "completed_at": "2026-12-23T15:27:58+05:30"
+  },
+  "909": {
+    "order_id": "909",
+    "customer": "Dev Malhotra",
+    "items": {
+      "M111": {
+        "name": "Molten Dark Chocolate Tart",
+        "quantity": 1,
+        "unit_price": 210.0,
+        "prep_time": 4,
+        "recipe": {
+          "Tart Shell": 1,
+          "Dark Chocolate": 0.08,
+          "Butter": 0.015
+        }
+      },
+      "M108": {
+        "name": "Smoked Tandoori Skewers",
+        "quantity": 1,
+        "unit_price": 290.0,
+        "prep_time": 12,
+        "recipe": {
+          "Chicken Tikka": 0.22,
+          "Mint Sauce": 0.03,
+          "Spice Mix": 0.015
+        }
+      },
+      "M110": {
+        "name": "Mango Saffron Lassi",
+        "quantity": 1,
+        "unit_price": 150.0,
+        "prep_time": 3,
+        "recipe": {
+          "Mango Pulp": 0.14,
+          "Yogurt": 0.18,
+          "Saffron Strands": 0.0005,
+          "Sugar": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Tart Shell": 1.0,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015,
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015,
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 109,
+    "subtotal": 650.0,
+    "express_fee": 65.0,
+    "gst_percent": 5.0,
+    "tax_amount": 35.75,
+    "total": 750.75,
+    "prep_minutes": 19,
+    "eta_minutes": 13,
+    "status": "Completed",
+    "station": "Station 4",
+    "notes": "Send extra napkins",
+    "created_at": "2026-12-23T16:43:58+05:30",
+    "historical": true,
+    "started_at": "2026-12-23T16:44:58+05:30",
+    "ready_at": "2026-12-23T16:56:58+05:30",
+    "completed_at": "2026-12-23T17:02:58+05:30"
+  }
+}

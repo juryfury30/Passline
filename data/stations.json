@@ -1,8 +1,22 @@
 {
-  "Station 1": {
-    "name": "Station 1"
+  "Counter 1": {
+    "name": "Counter 1",
+    "role": "primary",
+    "chef": "Chef Aarav"
   },
-  "Station 2": {
-    "name": "Station 2"
+  "Counter 2": {
+    "name": "Counter 2",
+    "role": "primary",
+    "chef": "Chef Meera"
+  },
+  "Counter 3": {
+    "name": "Counter 3",
+    "role": "reserve",
+    "chef": "Chef Rohan"
+  },
+  "Counter 4": {
+    "name": "Counter 4",
+    "role": "reserve",
+    "chef": "Chef Kavya"
   }
 }

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "REV-100",
+    "dish_id": "M106",
+    "dish_name": "Charred Butter Chicken Bowl",
+    "author": "Ananya Rao",
+    "rating": 5,
+    "comment": "The smoky makhani gravy is unreal. Arrived piping hot in 16 minutes with Express.",
+    "tier": "Express",
+    "created_at": "2026-12-22T14:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-101",
+    "dish_id": "M101",
+    "dish_name": "Paneer Tikka Wrap",
+    "author": "Kabir Mehta",
+    "rating": 5,
+    "comment": "Best paneer tikka wrap in the city — mint chutney is super fresh and actually spicy.",
+    "tier": "Standard",
+    "created_at": "2026-12-21T15:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-102",
+    "dish_id": "M107",
+    "dish_name": "Truffle Mushroom Flatbread",
+    "author": "Riya Kapoor",
+    "rating": 5,
+    "comment": "Wood-fired crust stayed blistered and the truffle aroma hit the second I opened the seal.",
+    "tier": "Standard",
+    "created_at": "2026-12-20T15:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-103",
+    "dish_id": "M111",
+    "dish_name": "Molten Dark Chocolate Tart",
+    "author": "Vikram Nair",
+    "rating": 5,
+    "comment": "Warm molten center with sea salt flakes. Ordered twice this week already.",
+    "tier": "Express",
+    "created_at": "2026-12-19T12:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-104",
+    "dish_id": "M103",
+    "dish_name": "Masala Fries",
+    "author": "Zoya Khan",
+    "rating": 5,
+    "comment": "Masala fries are genuinely addictive and didn't turn soggy on the way home.",
+    "tier": "Standard",
+    "created_at": "2026-12-18T10:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-105",
+    "dish_id": "M104",
+    "dish_name": "Cold Coffee",
+    "author": "Arjun Desai",
+    "rating": 5,
+    "comment": "Velvety, dark-roasted, not overly sweet. My daily 4 PM ritual.",
+    "tier": "Standard",
+    "created_at": "2026-12-17T09:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-106",
+    "dish_id": "M108",
+    "dish_name": "Smoked Tandoori Skewers",
+    "author": "Diya Menon",
+    "rating": 5,
+    "comment": "Charred perfection and super tender. Great macro-friendly dinner option.",
+    "tier": "Express",
+    "created_at": "2026-12-16T10:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-107",
+    "dish_id": "M112",
+    "dish_name": "Hyderabadi Dum Veg Biryani",
+    "author": "Siddharth Joshi",
+    "rating": 5,
+    "comment": "Felt like cracking open a real clay handi at a heritage Hyderabadi kitchen.",
+    "tier": "Standard",
+    "created_at": "2026-12-15T10:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-108",
+    "dish_id": "M110",
+    "dish_name": "Mango Saffron Lassi",
+    "author": "Tara Bhatia",
+    "rating": 5,
+    "comment": "Real Alphonso richness with genuine saffron warmth. Incredible pairing with the biryani.",
+    "tier": "Standard",
+    "created_at": "2026-12-14T15:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-109",
+    "dish_id": "M109",
+    "dish_name": "Crispy Lotus Stem Honey Chili",
+    "author": "Ishaan Verma",
+    "rating": 4,
+    "comment": "Ridiculously crispy glaze. Could eat a whole bowl myself.",
+    "tier": "Express",
+    "created_at": "2026-12-13T14:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-110",
+    "dish_id": "M102",
+    "dish_name": "Veggie Supreme Burger",
+    "author": "Neha Kulkarni",
+    "rating": 5,
+    "comment": "Crispy laced patty edge and soft toasted bun — way better than any fast-food chain.",
+    "tier": "Standard",
+    "created_at": "2026-12-12T11:48:58+05:30",
+    "verified": true
+  },
+  {
+    "id": "REV-111",
+    "dish_id": "M105",
+    "dish_name": "Grilled Cheese Sandwich",
+    "author": "Dev Malhotra",
+    "rating": 4,
+    "comment": "Golden sourdough pull and buttery crunch. Instant comfort.",
+    "tier": "Standard",
+    "created_at": "2026-12-11T15:48:58+05:30",
+    "verified": true
+  }
+]

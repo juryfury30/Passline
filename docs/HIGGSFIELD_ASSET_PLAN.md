@@ -1,13 +1,37 @@
-# Menu photography
+# Higgsfield Asset Plan (Stage 1: plan and cost, no generation yet)
 
-The built-in image generation tool produced two original contact sheets. The ten matching tiles were extracted with Windows System.Drawing, trimmed at their boundaries and encoded as local JPEGs in `static/dishes/M101.jpg` through `M110.jpg`. No commercial menu images were copied. Generated photographs illustrate presentation and cannot establish ingredients or allergens.
+The app already runs without any generated media (it uses built-in artwork). These assets make it
+look photographic. Nothing below has been generated: the Higgsfield workspace had **0 credits** when
+this plan was written, and generation only starts after you approve the cost.
 
-The original stacked tiffin mark is `static/mark.svg`. Streamlit supplies the Material Symbols used in controls.
+## Model and estimated cost
+Model: **GPT Image 2.6** (Higgsfield's recommended default for photos and product shots), 2k, high quality.
+Prices were read from Higgsfield's own cost preflight (nothing was charged).
 
-Use Menu & Recipes to upload a matching JPEG, PNG or WebP for a saved ID. Keep it near 3:2, under 5 MB and within 20 megapixels. Missing photos fall back to the category. Photos persist across JSON resets.
+| Asset | Count | Credits each | Subtotal |
+|---|---|---|---|
+| Dish photos (4:3) | 5 | 2 | 10 |
+| Hero still (16:9) | 1 | 2 | 2 |
+| **Required total** | | | **12** |
+| Hero loop video, 5 s, 16:9 (optional, Seedance 2.5) | 1 | 35 | 35 |
+| **Total with video** | | | **47** |
 
-## Generation prompts
+## Shared style line (append to every prompt, keeps the set consistent)
+> Professional food photography, dark slate backdrop, warm golden-hour rim light from the upper right,
+> shallow depth of field, gentle steam, rich saffron and ember tones, ultra-detailed, no text, no logos, no people.
 
-Create one SQUARE photographic contact sheet with exactly SIX different rectangular landscape photographs, in a perfectly regular 2 COLUMN by 3 ROW GRID, touching edge to edge, ZERO gaps borders or text, no typography. Each tile is 3:2 landscape. Reading from left to right then down, photographs are: two halves of paneer tikka wrap with clearly visible cubes of spiced Indian paneer red onions mint chutney; sesame bun veggie burger crispy breaded veg patty lettuce yellow cheese; masala dusted golden fries; iced blended cold coffee in clear short glass; diagonal grilled cheese sandwich halves with melted cheese; paneer tikka cubes on basmati rice in a bowl. Art directed luxury casual Indian lunch counter campaign on seamless pastel table backgrounds (butter yellow, light pink, powder blue, pale lilac, pale peach, light mint respectively), hard daylight crisp cast shadows, bright saturated colors, white ceramic dishes, gorgeous realistic textures and appetizing food styling, tactile editorial film photography from slightly above at 40 degrees. Center the food subject in each tile with breathing room around it; minimal props. No hands.
+## Prompts
+| File | Prompt (then add the shared style line) |
+|---|---|
+| `static/dishes/M101.jpg` | A paneer tikka wrap cut in half on a dark slate board, charred paneer cubes, mint chutney, sliced onions, 4:3 |
+| `static/dishes/M102.jpg` | A veggie supreme burger with a crisp veg patty, melted cheese, fresh lettuce in a toasted bun, 4:3 |
+| `static/dishes/M103.jpg` | A paper cone of golden masala fries dusted with red spice mix, 4:3 |
+| `static/dishes/M104.jpg` | A tall glass of creamy cold coffee with condensation and ice, coffee beans scattered around, 4:3 |
+| `static/dishes/M105.jpg` | A grilled cheese sandwich pulled apart showing molten cheese, 4:3 |
+| `static/hero.jpg` | Wide cinematic overhead shot of a glowing professional kitchen pass at golden hour, fire, steam and sparks rising, copper pans, empty space on the left for headline text, 16:9 |
+| `static/hero.mp4` (optional) | Image-to-video from `hero.jpg`: slow push-in, drifting steam and rising embers, seamless gentle motion, no cuts, no text, 5 seconds, 16:9 |
 
-Create one SQUARE photographic contact sheet with exactly SIX different rectangular landscape photographs, in a perfectly regular 2 COLUMN by 3 ROW GRID, touching edge to edge, ZERO gaps borders or text, no typography. Each tile is 3:2 landscape. Reading from left to right then down, photographs are: chana masala chickpea curry and white basmati in one bowl; two open faced cheese toasts with sweet yellow corn; mango lassi in clear short glass; fudgy chocolate brownie square with chocolate drizzle; iced coffee in low tumbler; veggie burger with breaded potato patty. Art directed luxury casual Indian lunch counter campaign on seamless pastel table backgrounds (butter yellow, light pink, powder blue, pale lilac, pale peach, light mint respectively), hard daylight crisp cast shadows, bright saturated colors, white ceramic dishes, gorgeous realistic textures and appetizing food styling, tactile editorial film photography from slightly above at 40 degrees. Center the food subject in each tile with breathing room around it; minimal props. No hands.
+## Dropping the files in
+Put the files at the paths above (JPG, PNG or WebP; the hero video can be MP4 or WebM).
+The customer menu, dish spotlight and hero pick them up automatically on the next refresh.
+Dish photos can also be uploaded from **Manager > Menu & Recipes > Dish photo**.

@@ -1,0 +1,34 @@
+{
+  "PASSLINE10": {
+    "code": "PASSLINE10",
+    "type": "percent",
+    "value": 10,
+    "min_subtotal": 200,
+    "max_discount": 150,
+    "label": "10% off orders above ₹200"
+  },
+  "FIRSTORDER": {
+    "code": "FIRSTORDER",
+    "type": "flat",
+    "value": 75,
+    "min_subtotal": 300,
+    "max_discount": 75,
+    "label": "₹75 off your first feast above ₹300"
+  },
+  "EXPRESSFREE": {
+    "code": "EXPRESSFREE",
+    "type": "waive_express",
+    "value": 100,
+    "min_subtotal": 250,
+    "max_discount": 200,
+    "label": "Free Express Priority 1 upgrade above ₹250"
+  },
+  "FEAST100": {
+    "code": "FEAST100",
+    "type": "flat",
+    "value": 100,
+    "min_subtotal": 600,
+    "max_discount": 100,
+    "label": "₹100 off group orders above ₹600"
+  }
+}

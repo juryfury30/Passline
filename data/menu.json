@@ -9,7 +9,13 @@
       "Tortilla": 1,
       "Mint Sauce": 0.03
     },
-    "description": "Smoky tandoor-grilled paneer, crunchy onions and mint chutney rolled in a warm tortilla."
+    "description": "Smoky tandoor-grilled paneer, crunchy onions and mint chutney rolled in a warm tortilla.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 8,
+      "cooking": 22,
+      "finishing": 8
+    }
   },
   "M102": {
     "name": "Veggie Supreme Burger",
@@ -22,7 +28,13 @@
       "Cheese Slice": 1,
       "Lettuce": 0.05
     },
-    "description": "Crisp veg patty, melted cheese and fresh lettuce stacked in a toasted bun."
+    "description": "Crisp veg patty, melted cheese and fresh lettuce stacked in a toasted bun.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 7,
+      "cooking": 17,
+      "finishing": 7
+    }
   },
   "M103": {
     "name": "Masala Fries",
@@ -33,7 +45,13 @@
       "Potato": 0.25,
       "Spice Mix": 0.02
     },
-    "description": "Golden fries tossed in our house masala spice mix. Impossible to share."
+    "description": "Golden fries tossed in our house masala spice mix. Impossible to share.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 5,
+      "cooking": 17,
+      "finishing": 5
+    }
   },
   "M104": {
     "name": "Cold Coffee",
@@ -45,7 +63,13 @@
       "Coffee Powder": 0.02,
       "Sugar": 0.03
     },
-    "description": "Slow-blended cold coffee with creamy milk and just the right sweetness."
+    "description": "Slow-blended cold coffee with creamy milk and just the right sweetness.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 5,
+      "cooking": 8,
+      "finishing": 4
+    }
   },
   "M105": {
     "name": "Grilled Cheese Sandwich",
@@ -57,68 +81,143 @@
       "Cheese Slice": 1,
       "Butter": 0.02
     },
-    "description": "Buttery toasted bread layered with molten cheese, grilled until golden."
+    "description": "Buttery toasted bread layered with molten cheese, grilled until golden.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 6,
+      "cooking": 17,
+      "finishing": 5
+    }
   },
   "M106": {
-    "name": "Paneer Tikka Rice Bowl",
-    "category": "Rice Bowls",
-    "price": 195,
-    "prep_time": 10,
+    "name": "Charred Butter Chicken Bowl",
+    "category": "Bowls",
+    "price": 340.0,
+    "prep_time": 11,
     "recipe": {
-      "Cooked Rice": 0.2,
-      "Paneer": 0.12,
-      "Tikka Sauce": 0.06,
-      "Butter": 0.01
+      "Chicken Tikka": 0.18,
+      "Makhani Gravy": 0.18,
+      "Basmati Rice": 0.16,
+      "Butter": 0.02
     },
-    "description": "Butter-seared paneer and a rich tikka sauce over warm rice."
+    "description": "Flame-kissed tandoor chicken glazed in velvety saffron makhani over aged basmati rice.",
+    "diet": "Non-veg",
+    "prep_stages": {
+      "preparation": 9,
+      "cooking": 32,
+      "finishing": 9
+    }
   },
   "M107": {
-    "name": "Chana Masala Rice Bowl",
-    "category": "Rice Bowls",
-    "price": 155,
-    "prep_time": 8,
+    "name": "Truffle Mushroom Flatbread",
+    "category": "Flatbreads",
+    "price": 320.0,
+    "prep_time": 10,
     "recipe": {
-      "Cooked Rice": 0.2,
-      "Chickpea Curry": 0.18,
-      "Spice Mix": 0.005
+      "Flatbread Base": 1,
+      "Wild Mushrooms": 0.12,
+      "Mozzarella": 0.09,
+      "Truffle Oil": 0.008
     },
-    "description": "Chickpeas in a spiced gravy spooned over a bed of rice."
+    "description": "Blistered artisan flatbread with roasted wild mushrooms, fior di latte and white truffle oil.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 10,
+      "cooking": 28,
+      "finishing": 8
+    }
   },
   "M108": {
-    "name": "Cheesy Corn Toast",
-    "category": "Sandwiches",
-    "price": 125,
-    "prep_time": 6,
+    "name": "Smoked Tandoori Skewers",
+    "category": "Grill",
+    "price": 290.0,
+    "prep_time": 12,
     "recipe": {
-      "Bread": 2,
-      "Sweet Corn": 0.08,
-      "Cheese Slice": 1,
-      "Butter": 0.015,
-      "Spice Mix": 0.003
+      "Chicken Tikka": 0.22,
+      "Mint Sauce": 0.03,
+      "Spice Mix": 0.015
     },
-    "description": "Two open toasts with sweet corn, bubbling cheese and a dusting of masala."
+    "description": "Two open-flame skewers of spiced charred chicken tikka with bright house mint chutney.",
+    "diet": "Non-veg",
+    "prep_stages": {
+      "preparation": 10,
+      "cooking": 30,
+      "finishing": 8
+    }
   },
   "M109": {
-    "name": "Mango Lassi",
-    "category": "Beverages",
-    "price": 105,
-    "prep_time": 4,
+    "name": "Crispy Lotus Stem Honey Chili",
+    "category": "Small Plates",
+    "price": 220.0,
+    "prep_time": 7,
     "recipe": {
-      "Mango Pulp": 0.09,
-      "Curd": 0.16,
-      "Sugar": 0.01
+      "Lotus Stem": 0.16,
+      "Honey Chili Glaze": 0.06,
+      "Spice Mix": 0.01
     },
-    "description": "Ripe mango blended with thick curd for a smooth, tangy drink."
+    "description": "Lacy flash-fried lotus stem lacquered in amber honey-chili glaze and toasted sesame.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 7,
+      "cooking": 20,
+      "finishing": 7
+    }
   },
   "M110": {
-    "name": "Warm Chocolate Brownie",
-    "category": "Desserts",
-    "price": 115,
-    "prep_time": 5,
+    "name": "Mango Saffron Lassi",
+    "category": "Beverages",
+    "price": 150.0,
+    "prep_time": 3,
     "recipe": {
-      "Chocolate Brownie": 1,
-      "Chocolate Sauce": 0.025
+      "Mango Pulp": 0.14,
+      "Yogurt": 0.18,
+      "Saffron Strands": 0.0005,
+      "Sugar": 0.02
     },
-    "description": "A warm, fudgy brownie finished with a drizzle of chocolate sauce."
+    "description": "Thick Alphonso mango yogurt whipped with steeped Kashmiri saffron and crushed pistachio.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 5,
+      "cooking": 10,
+      "finishing": 5
+    }
+  },
+  "M111": {
+    "name": "Molten Dark Chocolate Tart",
+    "category": "Desserts",
+    "price": 210.0,
+    "prep_time": 4,
+    "recipe": {
+      "Tart Shell": 1,
+      "Dark Chocolate": 0.08,
+      "Butter": 0.015
+    },
+    "description": "Warm 70% single-origin ganache flowing from a crisp cocoa shell, finished with flaky sea salt.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 6,
+      "cooking": 18,
+      "finishing": 6
+    }
+  },
+  "M112": {
+    "name": "Hyderabadi Dum Veg Biryani",
+    "category": "Bowls",
+    "price": 280.0,
+    "prep_time": 12,
+    "recipe": {
+      "Basmati Rice": 0.2,
+      "Paneer": 0.09,
+      "Caramelized Onion": 0.06,
+      "Saffron Strands": 0.0005,
+      "Mint Sauce": 0.03
+    },
+    "description": "Clay-pot steamed saffron basmati layered with charred paneer, mint and golden birista.",
+    "diet": "Veg",
+    "prep_stages": {
+      "preparation": 10,
+      "cooking": 34,
+      "finishing": 10
+    }
   }
 }

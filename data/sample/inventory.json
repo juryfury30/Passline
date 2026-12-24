@@ -12,53 +12,5 @@
   "Coffee Powder": {"stock": 0.6, "unit": "kg", "minimum_stock": 0.15, "cost_per_unit": 600.0},
   "Sugar": {"stock": 2.0, "unit": "kg", "minimum_stock": 0.4, "cost_per_unit": 45.0},
   "Bread": {"stock": 20.0, "unit": "pcs", "minimum_stock": 5.0, "cost_per_unit": 10.0},
-  "Butter": {"stock": 1.0, "unit": "kg", "minimum_stock": 0.2, "cost_per_unit": 400.0},
-  "Cooked Rice": {
-    "stock": 4,
-    "unit": "kg",
-    "minimum_stock": 0.8,
-    "cost_per_unit": 65
-  },
-  "Chickpea Curry": {
-    "stock": 3,
-    "unit": "kg",
-    "minimum_stock": 0.6,
-    "cost_per_unit": 140
-  },
-  "Tikka Sauce": {
-    "stock": 1.5,
-    "unit": "litres",
-    "minimum_stock": 0.3,
-    "cost_per_unit": 180
-  },
-  "Sweet Corn": {
-    "stock": 2,
-    "unit": "kg",
-    "minimum_stock": 0.4,
-    "cost_per_unit": 100
-  },
-  "Mango Pulp": {
-    "stock": 1.5,
-    "unit": "kg",
-    "minimum_stock": 0.3,
-    "cost_per_unit": 180
-  },
-  "Curd": {
-    "stock": 3,
-    "unit": "kg",
-    "minimum_stock": 0.6,
-    "cost_per_unit": 90
-  },
-  "Chocolate Brownie": {
-    "stock": 16,
-    "unit": "pcs",
-    "minimum_stock": 4,
-    "cost_per_unit": 38
-  },
-  "Chocolate Sauce": {
-    "stock": 0.6,
-    "unit": "litres",
-    "minimum_stock": 0.12,
-    "cost_per_unit": 260
-  }
+  "Butter": {"stock": 1.0, "unit": "kg", "minimum_stock": 0.2, "cost_per_unit": 400.0}
 }

@@ -1,10 +1,17 @@
-"""Local dish photography and optional legacy banner lookup."""
+"""Optional visual assets: dish photos and the hero banner.
 
-from io import BytesIO
-import os
-from tempfile import NamedTemporaryFile
-from PIL import Image
-import re
+Images and video are plain files in the project's static/ folder, so they can
+be generated with Higgsfield, uploaded from the manager screen, or copied in
+by hand. Nothing here is required: when a file is missing the interface falls
+back to its built-in artwork.
+
+    static/hero.mp4  (or hero.webm)   looping hero video
+    static/hero.jpg  (png / webp)     hero still, also used as the video poster
+    static/dishes/M101.jpg            one photo per dish ID (jpg, png, webp)
+
+Streamlit serves these files when `enableStaticServing = true` is set in
+.streamlit/config.toml (already configured in this project).
+"""
 
 from backend.storage import PROJECT_DIR
 
@@ -16,8 +23,6 @@ MAX_IMAGE_BYTES = 5 * 1024 * 1024
 
 def _find_file(folder, base_name, extensions):
     """Return the first existing file called base_name with an allowed extension."""
-    if not re.fullmatch(r"[\w-]+", base_name):
-        return None
     for extension in extensions:
         candidate = folder / f"{base_name}{extension}"
         if candidate.is_file():
@@ -28,7 +33,7 @@ def _find_file(folder, base_name, extensions):
 def _to_url(file_path):
     """Build the URL Streamlit uses for a static file (mtime busts the browser cache)."""
     relative_path = file_path.relative_to(STATIC_DIR).as_posix()
-    return f"app/static/{relative_path}?v={file_path.stat().st_mtime_ns}"
+    return f"app/static/{relative_path}?v={int(file_path.stat().st_mtime)}"
 
 
 def get_dish_image_url(item_id):
@@ -55,43 +60,23 @@ def get_hero_media():
 def save_dish_image(item_id, file_bytes, file_name):
     """Store an uploaded dish photo as static/dishes/<ID>.<ext>."""
     cleaned_id = str(item_id).strip().upper()
-    if not re.fullmatch(r"[\w-]+", cleaned_id):
-        return False, "Use only letters, digits, underscores and hyphens in dish IDs."
+    if not cleaned_id:
+        return False, "Save the dish first, then add its photo."
     extension = "." + str(file_name).rsplit(".", 1)[-1].lower() if "." in str(file_name) else ""
     if extension not in IMAGE_EXTENSIONS:
         return False, "Use a JPG, PNG or WebP image."
     if len(file_bytes) > MAX_IMAGE_BYTES:
         return False, "Image is larger than 5 MB. Please use a smaller file."
 
-    expected = {".png": "PNG", ".webp": "WEBP", ".jpg": "JPEG", ".jpeg": "JPEG"}
-    try:
-        with Image.open(BytesIO(file_bytes)) as image:
-            if image.format != expected[extension] or image.width * image.height > 20_000_000:
-                return False, "Choose a matching JPG, PNG or WebP photo up to 20 megapixels."
-            image.load()
-    except (Image.DecompressionBombError, OSError, ValueError, SyntaxError):
-        return False, "Unable to read this photo. Try another image."
-
+    remove_dish_image(cleaned_id)  # keep exactly one photo per dish
     folder = STATIC_DIR / "dishes"
     folder.mkdir(parents=True, exist_ok=True)
-    target = folder / f"{cleaned_id}{extension}"
-    with NamedTemporaryFile(dir=folder, delete=False) as temporary:
-        temporary.write(file_bytes)
-    try:
-        os.replace(temporary.name, target)
-    finally:
-        target_temp = folder / temporary.name
-        target_temp.unlink(missing_ok=True)
-    for suffix in IMAGE_EXTENSIONS:
-        if suffix != extension:
-            target.with_suffix(suffix).unlink(missing_ok=True)
+    (folder / f"{cleaned_id}{extension}").write_bytes(file_bytes)
     return True, f"Photo saved for {cleaned_id}."
 
 
 def remove_dish_image(item_id):
     """Delete any stored photo of a dish. Returns True when something was removed."""
-    if not re.fullmatch(r"[\w-]+", str(item_id).strip()):
-        return False
     removed = False
     folder = STATIC_DIR / "dishes"
     for extension in IMAGE_EXTENSIONS:

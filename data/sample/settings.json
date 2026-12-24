@@ -5,5 +5,10 @@
   "bottleneck_minutes": 20,
   "currency_symbol": "₹",
   "next_order_id": 1001,
-  "next_sequence": 1
+  "next_sequence": 1,
+  "primary_counter_threshold_seconds": 45,
+  "starvation_wait_seconds": 90,
+  "hold_warning_minutes": 5.0,
+  "hold_critical_minutes": 10.0,
+  "surge_protection_enabled": true
 }
