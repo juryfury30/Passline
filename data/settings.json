@@ -4,6 +4,6 @@
   "bulk_order_threshold": 8,
   "bottleneck_minutes": 20,
   "currency_symbol": "₹",
-  "next_order_id": 1002,
-  "next_sequence": 2
+  "next_order_id": 1007,
+  "next_sequence": 7
 }

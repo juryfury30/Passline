@@ -1,5 +1,7 @@
 """Menu and recipe editing helpers."""
 
+from math import isfinite
+
 from backend.inventory import check_recipe_stock
 
 
@@ -52,8 +54,8 @@ def parse_recipe_text(recipe_text, inventory):
             quantity = float(quantity_text.strip())
         except ValueError:
             return None, f"Quantity for {ingredient_name} must be a number."
-        if quantity <= 0:
-            return None, f"Quantity for {ingredient_name} must be greater than zero."
+        if not isfinite(quantity) or round(quantity, 4) <= 0:
+            return None, f"Enter a finite quantity of at least 0.0001 for {ingredient_name}."
         if ingredient_name in recipe:
             return None, f"Ingredient '{ingredient_name}' appears more than once."
         recipe[ingredient_name] = round(quantity, 4)
@@ -69,7 +71,7 @@ def save_menu_item(menu, item_id, name, category, price, prep_time, recipe):
     cleaned_name = name.strip()
     if not cleaned_id or not cleaned_name:
         return False, "Dish ID and dish name are required."
-    if price <= 0 or prep_time <= 0:
+    if not isfinite(price) or round(price, 2) <= 0 or not isfinite(prep_time) or prep_time < 1:
         return False, "Price and preparation time must be greater than zero."
     if not recipe:
         return False, "A dish must have at least one recipe ingredient."

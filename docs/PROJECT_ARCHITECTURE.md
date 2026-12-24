@@ -200,12 +200,14 @@ The application saves five dictionaries as JSON files in `data/`:
 - `settings.json`
 - `orders.json`
 
-JSON was selected because it maps naturally to Python dictionaries and supports nested recipe/order data without adding a database server. The save function writes a temporary file before replacing the current file.
+JSON maps naturally to dictionaries and nested recipes. An empty installation seeds all five files from data/sample. Partial live sets and unreadable JSON fail closed. Each load carries an in-memory snapshot. Before saving, a process-local lock protects comparison with disk and replacement of changed files. A stale snapshot triggers a refresh message. The application attempts to roll back earlier replacements on a write error. Sample restore is an explicit override.
+
+app.py routes each browser session to ui/customer.py or ui/manager.py. Cart, filters, checkout fields and receipt access belong to the session. Menu photos belong to static/dishes and persist through resets. ui/theme.py loads base.css and the active portal stylesheet. The browser uses native Streamlit widgets, with escaped HTML for typography, tables and charts.
 
 ## 10. Scope and limitations to state honestly
 
 - One running application on one laptop is the assumed demo setup.
-- JSON files are not safe for multiple independent users writing simultaneously.
+- Concurrent sessions on one server have stale-write checks. Independent processes and crashes between replacements remain risks. A form left open can contain outdated values. Review the latest records before editing.
 - The manager PIN is a classroom gate, not secure enterprise authentication.
 - ETA is a queue estimate; it is not a sensor-based live kitchen timer.
 - All workstations are interchangeable; specialised station skills are not modelled.

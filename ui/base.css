@@ -1,0 +1,69 @@
+:root {
+  --ink:#191927; --muted:#585864; --accent:#c62f19; --butter:#ffdc64;
+  --lilac:#e5dfff; --line:#dedee5;
+}
+body:has(.brand small) { --accent:#303da1 }
+.stApp:has(.brand small) { background:#f6f7fa }
+[data-testid="stHeader"] { background:transparent; height:0 }
+[data-testid="stToolbar"] { display:none }
+[data-testid="stMainBlockContainer"] {
+  max-width:1320px; padding: 18px clamp(16px,3.5vw,40px) 32px;
+}
+.st-key-mast {
+  padding-bottom:16px; border-bottom:2px solid var(--ink); margin-bottom:12px;
+}
+.brand {
+  color:var(--accent); font:1000 32px/1 Arial,sans-serif;
+  letter-spacing:-2px; display:flex; align-items:center; gap:10px; white-space:nowrap;
+}
+.brand small, .staff {
+  font:700 12px/1.5 monospace; letter-spacing:.09em;
+  color:var(--muted); text-transform:uppercase;
+}
+.brand small { border-left:1px solid #bdbdc8; padding-left:14px; margin-left:6px }
+.stApp .stButton button, .stApp .stFormSubmitButton button {
+  min-height:44px; font-weight:650; transition:background-color .15s,color .15s;
+}
+.stApp button[kind="primary"], .stApp button[kind="primaryFormSubmit"] {
+  background:var(--accent); border-color:var(--accent); color:white;
+}
+.stApp button[kind="primary"]:enabled:hover, .stApp button[kind="primaryFormSubmit"]:enabled:hover {
+  background:var(--ink); border-color:var(--ink);
+}
+.stApp button:disabled { opacity:.6 }
+.stApp button:focus-visible, .stApp a:focus-visible {
+  outline:3px solid #2661ce; outline-offset:3px;
+}
+.stApp .st-key-links button { border-radius:30px; padding:8px 18px }
+.stApp .st-key-links button[kind="secondary"] { background:var(--ink); border-color:var(--ink); color:white }
+.stApp .st-key-links button p { font-weight:650 }
+.stApp .st-key-links button[kind="tertiary"]:hover { background:#eeeef5; color:var(--ink) }
+.stApp .st-key-gate {
+  margin:clamp(24px,9vh,100px) auto; padding:clamp(20px,4vw,40px);
+  border:1px solid var(--line); border-top:6px solid var(--accent); background:white;
+}
+.staff { color:var(--accent) }
+.stApp h1, .stApp h2, .stApp h3 { letter-spacing:-.04em; line-height:1.15 }
+.stApp .st-key-gate h1 { font-size:36px; padding:0 }
+.colophon {
+  margin-top:40px; padding:22px 0; border-top:1px solid var(--line);
+  display:flex; align-items:center; justify-content:space-between; color:var(--muted); font-size:14px;
+}
+.colophon b { color:var(--ink); letter-spacing:-.05em; font-size:18px }
+@media(max-width:760px){
+  .st-key-mast { gap:12px; margin-bottom:0; padding-bottom:12px }
+  .st-key-mast .st-key-wordmark { min-width:100% }
+  .brand { font-size:27px; letter-spacing:-1.6px }
+  .brand img { width:35px; height:35px }
+  .stApp .st-key-links button { padding:6px clamp(8px,2.2vw,16px) }
+  .stApp .st-key-links button p { font-size:14px }
+}
+.stApp [data-testid="stLayoutWrapper"]:has(> .st-key-gate) { margin-inline:auto }
+@media(max-width:640px){
+  .brand small { display:none }
+  .st-key-mast:has(.brand small) .brand { font-size:22px; gap:5px }
+  .st-key-mast:has(.brand small) .brand img { width:29px; height:29px }
+}
+@media(prefers-reduced-motion:reduce){
+  .stApp * { transition:none!important; animation:none!important }
+}

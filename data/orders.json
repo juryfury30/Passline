@@ -1,11 +1,81 @@
 {
   "1001": {
     "order_id": "1001",
-    "customer": "Kobe",
+    "customer": "I",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 1,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    },
+    "total_units": 3,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 1,
+    "subtotal": 410.0,
+    "express_fee": 41.0,
+    "gst_percent": 5.0,
+    "tax_amount": 22.55,
+    "total": 473.55,
+    "prep_minutes": 17,
+    "eta_minutes": 17,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-10T13:28:26+05:30",
+    "started_at": "2026-12-10T13:28:51+05:30",
+    "ready_at": "2026-12-10T13:28:57+05:30",
+    "completed_at": "2026-12-10T13:29:02+05:30"
+  },
+  "1002": {
+    "order_id": "1002",
+    "customer": "Jayanth",
     "items": {
       "M101": {
         "name": "Paneer Tikka Wrap",
-        "quantity": 3,
+        "quantity": 1,
         "unit_price": 160.0,
         "prep_time": 8,
         "recipe": {
@@ -16,7 +86,121 @@
       },
       "M102": {
         "name": "Veggie Supreme Burger",
-        "quantity": 4,
+        "quantity": 3,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 2,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03,
+      "Burger Bun": 3.0,
+      "Veg Patty": 3.0,
+      "Cheese Slice": 5.0,
+      "Lettuce": 0.15000000000000002,
+      "Bread": 4.0,
+      "Butter": 0.04
+    },
+    "total_units": 6,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 2,
+    "subtotal": 840.0,
+    "express_fee": 84.0,
+    "gst_percent": 5.0,
+    "tax_amount": 46.2,
+    "total": 970.2,
+    "prep_minutes": 36,
+    "eta_minutes": 36,
+    "status": "Completed",
+    "station": "Station 1",
+    "notes": "",
+    "created_at": "2026-12-16T22:31:06+05:30",
+    "started_at": "2026-12-16T22:32:09+05:30",
+    "ready_at": "2026-12-16T22:32:16+05:30",
+    "completed_at": "2026-12-16T22:32:18+05:30"
+  },
+  "1003": {
+    "order_id": "1003",
+    "customer": "Govi",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 1,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 1,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Burger Bun": 1.0,
+      "Veg Patty": 1.0,
+      "Cheese Slice": 1.0,
+      "Lettuce": 0.05,
+      "Paneer": 0.15,
+      "Tortilla": 1.0,
+      "Mint Sauce": 0.03
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 3,
+    "subtotal": 300.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 15.0,
+    "total": 315.0,
+    "prep_minutes": 14,
+    "eta_minutes": 14,
+    "status": "Completed",
+    "station": "Station 2",
+    "notes": "",
+    "created_at": "2026-12-16T23:17:08+05:30",
+    "started_at": "2026-12-23T00:18:52+05:30",
+    "ready_at": "2026-12-23T00:19:01+05:30",
+    "completed_at": "2026-12-23T11:51:11+05:30"
+  },
+  "1004": {
+    "order_id": "1004",
+    "customer": "kobi",
+    "items": {
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 3,
         "unit_price": 140.0,
         "prep_time": 6,
         "recipe": {
@@ -28,7 +212,7 @@
       },
       "M103": {
         "name": "Masala Fries",
-        "quantity": 2,
+        "quantity": 3,
         "unit_price": 90.0,
         "prep_time": 4,
         "recipe": {
@@ -36,61 +220,171 @@
           "Spice Mix": 0.02
         }
       },
-      "M104": {
-        "name": "Cold Coffee",
-        "quantity": 3,
-        "unit_price": 110.0,
-        "prep_time": 3,
-        "recipe": {
-          "Milk": 0.25,
-          "Coffee Powder": 0.02,
-          "Sugar": 0.03
-        }
-      },
-      "M105": {
-        "name": "Grilled Cheese Sandwich",
-        "quantity": 3,
-        "unit_price": 130.0,
-        "prep_time": 5,
+      "M108": {
+        "name": "Cheesy Corn Toast",
+        "quantity": 2,
+        "unit_price": 125.0,
+        "prep_time": 6,
         "recipe": {
           "Bread": 2,
+          "Sweet Corn": 0.08,
           "Cheese Slice": 1,
-          "Butter": 0.02
+          "Butter": 0.015,
+          "Spice Mix": 0.003
         }
       }
     },
     "ingredients_used": {
-      "Paneer": 0.44999999999999996,
-      "Tortilla": 3.0,
-      "Mint Sauce": 0.09,
-      "Burger Bun": 4.0,
-      "Veg Patty": 4.0,
-      "Cheese Slice": 7.0,
-      "Lettuce": 0.2,
-      "Potato": 0.5,
-      "Spice Mix": 0.04,
-      "Milk": 0.75,
-      "Coffee Powder": 0.06,
-      "Sugar": 0.09,
-      "Bread": 6.0,
-      "Butter": 0.06
+      "Burger Bun": 3.0,
+      "Veg Patty": 3.0,
+      "Cheese Slice": 5.0,
+      "Lettuce": 0.15000000000000002,
+      "Potato": 0.75,
+      "Spice Mix": 0.066,
+      "Bread": 4.0,
+      "Sweet Corn": 0.16,
+      "Butter": 0.03
     },
-    "total_units": 15,
+    "total_units": 8,
     "tier": "Express",
     "priority": 1,
-    "sequence": 1,
-    "subtotal": 1940.0,
-    "express_fee": 194.0,
+    "sequence": 4,
+    "subtotal": 940.0,
+    "express_fee": 94.0,
     "gst_percent": 5.0,
-    "tax_amount": 106.7,
-    "total": 2240.7,
-    "prep_minutes": 80,
-    "eta_minutes": 80,
+    "tax_amount": 51.7,
+    "total": 1085.7,
+    "prep_minutes": 42,
+    "eta_minutes": 42,
     "status": "Completed",
     "station": "Station 1",
-    "created_at": "2026-12-08T21:32:33+05:30",
-    "started_at": "2026-12-08T21:35:35+05:30",
-    "ready_at": "2026-12-08T21:36:02+05:30",
-    "completed_at": "2026-12-08T21:36:07+05:30"
+    "notes": "",
+    "created_at": "2026-12-23T00:18:18+05:30",
+    "started_at": "2026-12-23T00:18:48+05:30",
+    "ready_at": "2026-12-23T00:19:02+05:30",
+    "completed_at": "2026-12-23T11:51:12+05:30"
+  },
+  "1005": {
+    "order_id": "1005",
+    "customer": "Mohan Lal",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 7,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M108": {
+        "name": "Cheesy Corn Toast",
+        "quantity": 2,
+        "unit_price": 125.0,
+        "prep_time": 6,
+        "recipe": {
+          "Bread": 2,
+          "Sweet Corn": 0.08,
+          "Cheese Slice": 1,
+          "Butter": 0.015,
+          "Spice Mix": 0.003
+        }
+      },
+      "M107": {
+        "name": "Chana Masala Rice Bowl",
+        "quantity": 4,
+        "unit_price": 155.0,
+        "prep_time": 8,
+        "recipe": {
+          "Cooked Rice": 0.2,
+          "Chickpea Curry": 0.18,
+          "Spice Mix": 0.005
+        }
+      },
+      "M109": {
+        "name": "Mango Lassi",
+        "quantity": 2,
+        "unit_price": 105.0,
+        "prep_time": 4,
+        "recipe": {
+          "Mango Pulp": 0.09,
+          "Curd": 0.16,
+          "Sugar": 0.01
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 1.05,
+      "Tortilla": 7.0,
+      "Mint Sauce": 0.21,
+      "Bread": 4.0,
+      "Sweet Corn": 0.16,
+      "Cheese Slice": 2.0,
+      "Butter": 0.03,
+      "Spice Mix": 0.026000000000000002,
+      "Cooked Rice": 0.8,
+      "Chickpea Curry": 0.72,
+      "Mango Pulp": 0.18,
+      "Curd": 0.32,
+      "Sugar": 0.02
+    },
+    "total_units": 15,
+    "tier": "Bulk",
+    "priority": 2,
+    "sequence": 5,
+    "subtotal": 2200.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 110.0,
+    "total": 2310.0,
+    "prep_minutes": 108,
+    "eta_minutes": 108,
+    "status": "Ready",
+    "station": "Station 1",
+    "notes": "Extra spicy",
+    "created_at": "2026-12-23T11:51:51+05:30",
+    "started_at": "2026-12-23T11:52:54+05:30",
+    "ready_at": "2026-12-23T11:53:33+05:30"
+  },
+  "1006": {
+    "order_id": "1006",
+    "customer": "Ojas",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 2,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.3,
+      "Tortilla": 2.0,
+      "Mint Sauce": 0.06
+    },
+    "total_units": 2,
+    "tier": "Standard",
+    "priority": 3,
+    "sequence": 6,
+    "subtotal": 320.0,
+    "express_fee": 0.0,
+    "gst_percent": 5.0,
+    "tax_amount": 16.0,
+    "total": 336.0,
+    "prep_minutes": 16,
+    "eta_minutes": 16,
+    "status": "Ready",
+    "station": "Station 2",
+    "notes": "No onion no garlic",
+    "created_at": "2026-12-23T11:52:26+05:30",
+    "started_at": "2026-12-23T11:52:58+05:30",
+    "ready_at": "2026-12-23T11:53:36+05:30"
   }
 }
