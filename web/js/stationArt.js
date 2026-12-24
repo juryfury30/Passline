@@ -26,12 +26,14 @@ export function actionLabel(action) {
 export function stationSceneSvg(actionOrSpecialty = '', isActive = false, chefAccent = '#E89A3C') {
   const k = String(actionOrSpecialty || '').toLowerCase();
   let mode = 'idle';
-  if (['fire', 'sear', 'melt', 'fry', 'toss', 'simmer', 'steam', 'oven', 'stretch', 'whip', 'pour', 'plate', 'pass'].includes(k)) {
+  if (!isActive) {
+    mode = 'idle';
+  } else if (['fire', 'sear', 'melt', 'fry', 'toss', 'simmer', 'steam', 'oven', 'stretch', 'whip', 'pour', 'plate', 'pass'].includes(k)) {
     mode = k;
-  } else if (k.includes('oven')) mode = isActive ? 'oven' : 'stretch';
-  else if (k.includes('bar') || k.includes('pastry')) mode = isActive ? 'whip' : 'pour';
-  else if (k.includes('wok') || k.includes('plancha')) mode = isActive ? 'toss' : 'sear';
-  else mode = isActive ? 'fire' : 'simmer';
+  } else if (k.includes('oven')) mode = 'oven';
+  else if (k.includes('bar') || k.includes('pastry')) mode = 'whip';
+  else if (k.includes('wok') || k.includes('plancha')) mode = 'toss';
+  else mode = 'fire';
 
   const cls = `st-scene st-mode-${mode} ${isActive ? 'is-firing' : 'is-idle'}`;
 
@@ -86,7 +88,15 @@ export function stationSceneSvg(actionOrSpecialty = '', isActive = false, chefAc
   let prop = '';
   let glowColor = '#E89A3C';
 
-  if (mode === 'fire') {
+  if (mode === 'idle') {
+    glowColor = '#38B27A';
+    prop = `
+      <!-- Clean, empty workstation ready for incoming orders -->
+      <rect x="102" y="75" width="76" height="6" rx="2" fill="#1C212D" stroke="rgba(56,178,122,0.28)" stroke-width="1"/>
+      <circle cx="140" cy="60" r="14" fill="rgba(56,178,122,0.08)" stroke="rgba(56,178,122,0.32)" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <path d="M134 60l4 4 8-8" fill="none" stroke="#38B27A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    `;
+  } else if (mode === 'fire') {
     glowColor = '#E6574C';
     prop = `
       <rect x="96" y="59" width="84" height="22" rx="4" fill="#202530" stroke="rgba(247,242,232,0.16)" stroke-width="1.3"/>

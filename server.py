@@ -205,16 +205,17 @@ def _public_metrics(data: dict[str, Any]) -> dict[str, Any]:
     orders = data["orders"]
     history = _read_extra(HISTORY_FILE, {})
     merged = {**history, **orders}
-    pending = len(get_pending_heap(orders))
-    preparing = sum(1 for o in orders.values() if o.get("status") == "Preparing")
+    item_state = get_item_station_state(orders, data["stations"], data["settings"])
+    pending_items = sum(len(q) for q in item_state["queues_by_station"].values())
+    active_items = sum(1 for t in item_state["active_by_station"].values() if t is not None)
     ready = sum(1 for o in orders.values() if o.get("status") == "Ready")
     available_dishes = sum(1 for item in data["menu"].values() if get_dish_availability(item, data["inventory"])[0])
     avg_turnaround = get_average_turnaround_minutes(merged) or 14.2
-    loads = get_station_workloads(orders, data["stations"])
+    loads = item_state["workloads"]
     min_wait = int(min(loads.values())) if loads else 0
     return {
-        "queue_depth": pending,
-        "cooking_now": preparing,
+        "queue_depth": pending_items,
+        "cooking_now": active_items,
         "ready_now": ready,
         "active_stations": len(data["stations"]),
         "available_dishes": available_dishes,
@@ -737,14 +738,18 @@ def api_manager_state(token: str = Depends(_require_manager)):
     workloads = item_state["workloads"]
     max_q = item_state["max_queue_per_station"]
     queue = _queue_snapshot(data)
-    workloads = get_station_workloads(data["orders"], data["stations"])
     limit = max(1, int(data["settings"].get("bottleneck_minutes", 20)))
 
     active_by_station: dict[str, list[dict[str, Any]]] = {s: [] for s in data["stations"]}
     ready_orders: list[dict[str, Any]] = []
     for oid, o in data["orders"].items():
-        if o.get("status") == "Preparing" and o.get("station") in active_by_station:
-            active_by_station[o["station"]].append({**o, "age_minutes": get_order_age_minutes(o)})
+        if o.get("status") == "Preparing":
+            seen_stations = set()
+            for task in ensure_order_item_tasks(o):
+                t_station = task.get("station")
+                if task.get("status") == "Preparing" and t_station in active_by_station and t_station not in seen_stations:
+                    seen_stations.add(t_station)
+                    active_by_station[t_station].append({**o, "age_minutes": get_order_age_minutes(o)})
         elif o.get("status") == "Ready":
             ready_orders.append({**o, "age_minutes": get_order_age_minutes(o)})
 
@@ -891,6 +896,10 @@ def api_cancel_order(order_id: str, token: str = Depends(_require_manager)):
     ok, msg = cancel_pending_order(data, order_id)
     if not ok:
         raise HTTPException(status_code=400, detail=msg)
+    order = data["orders"].get(str(order_id))
+    if order is not None:
+        order["item_tasks"] = []
+    _auto_assign_idle_stations(data)
     save_all_data(data)
     _broadcast("order_updated", {"order_id": order_id, "status": "Cancelled"})
     return {"ok": True, "message": msg}

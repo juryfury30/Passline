@@ -20,10 +20,10 @@ export const opsState = {
 };
 
 const STANDBY_PREP = {
-  hearth: 'Stoking live charcoal embers · Brushing skewer rails & tempering smoked ghee',
-  wok: 'Seasoning cast-iron plancha · Prepping twice-cut fries & 11-spice masala tin',
-  oven: 'Folding 48h fermented dough balls · Holding stone deck steady at 420°C',
-  bar: 'Steeping 16h Chikmagalur roast · Chilling glasses & saffron milk infusion',
+  hearth: 'Workstation is empty and ready for incoming orders.',
+  wok: 'Workstation is empty and ready for incoming orders.',
+  oven: 'Workstation is empty and ready for incoming orders.',
+  bar: 'Workstation is empty and ready for incoming orders.',
 };
 
 function standbyNote(specialty = '') {
@@ -742,7 +742,7 @@ export function patchStationsLive() {
         const stepData = currentTaskStepInfo(s, task);
         return `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
       }
-      return `${chef}: Mise-en-place on ${info.specialty || name}`;
+      return `${chef}: Idle — ready for orders`;
     });
     tickerEl.innerHTML = msgs.map((msg) => `<span>${esc(msg)}</span>`).join('<i class="pl-ticker-dot">•</i>');
   }
@@ -808,7 +808,7 @@ function renderStations(s) {
       const stepData = currentTaskStepInfo(s, task);
       return `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
     }
-    return `${chef}: Mise-en-place on ${info.specialty || name}`;
+    return `${chef}: Idle — ready for orders`;
   });
 
   return `
@@ -847,11 +847,11 @@ function renderStations(s) {
         const queuedMins = stationQ.reduce((sum, qo) => sum + Number(qo.prep_minutes || 0), 0);
         const isFiring = Boolean(task);
         const isOver = load > limit;
-        const statusLabel = isOver ? 'BUSY LOAD' : isFiring ? 'COOKING 1 ITEM' : 'MISE-EN-PLACE';
+        const statusLabel = isOver ? 'BUSY LOAD' : isFiring ? 'COOKING 1 ITEM' : 'IDLE / READY';
         const statusCls = isOver ? 'pl-badge--bad' : isFiring ? 'pl-badge--ember' : 'pl-badge--ok';
         const primaryInfo = task ? currentTaskStepInfo(s, task) : null;
-        const sceneAction = primaryInfo ? primaryInfo.activeStep.action : (info.specialty || '');
-        const techLabel = primaryInfo ? actionLabel(primaryInfo.activeStep.action) : (info.specialty || 'Main Pass');
+        const sceneAction = primaryInfo ? primaryInfo.activeStep.action : 'idle';
+        const techLabel = primaryInfo ? actionLabel(primaryInfo.activeStep.action) : 'Empty · Ready';
         const dishObj = task ? s.menu?.[task.item_id] : null;
         const onFinal = primaryInfo ? primaryInfo.stepIdx === primaryInfo.steps.length - 1 : false;
 
