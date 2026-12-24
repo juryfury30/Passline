@@ -339,7 +339,7 @@ function renderKds(s) {
                     <img src="${esc(dish?.photo_url || '/static/dishes/M101.jpg')}" alt="${esc(task.name)}" style="width:46px;height:34px;border-radius:7px;object-fit:cover;border:1px solid var(--line);flex:none" />
                     <div>
                       <strong style="display:block;font-size:.96rem">1× ${esc(task.name)}</strong>
-                      <span class="muted" style="font-size:.76rem">Order #${esc(task.order_id)} · ${esc(task.customer || '')}</span>
+                      <span class="muted" style="font-size:.76rem">Task #${esc(task.task_id)} · Order #${esc(task.order_id)} · ${esc(task.customer || '')}</span>
                     </div>
                   </div>
                   <button class="btn btn--primary btn--sm btn--block" data-act="task-ready" data-id="${esc(task.task_id)}">${icon('check', 14)} Mark Item Ready</button>
@@ -891,7 +891,7 @@ function renderStations(s) {
                       <img src="${esc(dishObj?.photo_url || '/static/dishes/M101.jpg')}" alt="${esc(task.name)}" style="width:44px;height:33px;border-radius:7px;object-fit:cover;border:1px solid var(--line);flex:none" />
                       <span style="min-width:0">
                         <strong style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">1× ${esc(task.name)}</strong>
-                        <small class="muted" style="display:block;font-size:.73rem">Order #${esc(task.order_id)} · ${esc(task.customer || '')} · ${task.prep_minutes}m</small>
+                        <small class="muted" style="display:block;font-size:.73rem">Task #${esc(task.task_id)} · Order #${esc(task.order_id)} · ${esc(task.customer || '')} · ${task.prep_minutes}m</small>
                       </span>
                     </span>
                     <span class="pl-badge ${task.tier === 'Express' ? 'pl-badge--gold' : task.tier === 'Bulk' ? 'pl-badge--bulk' : ''}">${esc(task.tier || 'Standard')}</span>
@@ -930,11 +930,17 @@ function renderStations(s) {
                   <span class="pl-st-q-pos">${qi === 0 ? 'NEXT' : `#${qi + 1}`}</span>
                   <div class="pl-st-q-body">
                     <strong>1× ${esc(qt.name)}</strong>
-                    <span class="muted">Order #${esc(qt.order_id)} · ${esc(qt.customer || '')}</span>
+                    <span class="muted">Task #${esc(qt.task_id)} · Order #${esc(qt.order_id)} · ${esc(qt.customer || '')}</span>
                   </div>
                   <span class="pl-badge ${qt.tier === 'Express' ? 'pl-badge--gold' : qt.tier === 'Bulk' ? 'pl-badge--bulk' : ''} num">${esc(qt.tier)} · ${qt.prep_minutes}m</span>
                 </div>
-              `).join('') : `<div class="muted" style="font-size:.76rem;padding:6px 2px">No food items waiting behind this station.</div>`}
+              `).join('') : `<div class="muted" style="font-size:.76rem;padding:6px 2px">${
+                totalQueuedItems > 0
+                  ? `This queue is empty · ${totalQueuedItems} item(s) waiting on other stations (auto-pulls next when done).`
+                  : isFiring
+                    ? 'Kitchen queue is empty — this station will go idle when done.'
+                    : 'No food items waiting behind this station.'
+              }</div>`}
             </div>
           </article>
         `;

@@ -532,12 +532,18 @@ document.addEventListener('click', async (e) => {
     if (act === 'ops-dispatch') { const r = await api.dispatch(); soundOrderConfirmed(); toast(r.message, 'ok'); await loadOps(); return renderRoute(); }
     if (act === 'ops-ready') { const r = await api.markReady(actEl.dataset.id); soundOrderReady(); toast(r.message, 'ok'); await loadOps(); return renderRoute(); }
     if (act === 'task-ready') {
-      const r = await api.markTaskReady(actEl.dataset.id);
-      if (r.info?.order_ready) soundOrderReady();
-      else soundOrderConfirmed();
-      toast(r.message, 'ok');
-      await loadOps();
-      return renderRoute();
+      if (actEl.disabled) return;
+      actEl.disabled = true;
+      try {
+        const r = await api.markTaskReady(actEl.dataset.id);
+        if (r.info?.order_ready) soundOrderReady();
+        else soundOrderConfirmed();
+        toast(r.message, 'ok');
+        await loadOps();
+        return renderRoute();
+      } finally {
+        actEl.disabled = false;
+      }
     }
     if (act === 'ops-complete') { const r = await api.markComplete(actEl.dataset.id); soundOrderCompleted(); toast(r.message, 'ok'); await loadOps(); return renderRoute(); }
     if (act === 'ops-cancel') { const r = await api.cancelOrder(actEl.dataset.id); toast(r.message, 'ok'); await loadOps(); return renderRoute(); }
