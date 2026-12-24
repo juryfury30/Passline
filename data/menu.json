@@ -1,0 +1,57 @@
+{
+  "M101": {
+    "name": "Paneer Tikka Wrap",
+    "category": "Wraps",
+    "price": 160.0,
+    "prep_time": 8,
+    "recipe": {
+      "Paneer": 0.15,
+      "Tortilla": 1,
+      "Mint Sauce": 0.03
+    }
+  },
+  "M102": {
+    "name": "Veggie Supreme Burger",
+    "category": "Burgers",
+    "price": 140.0,
+    "prep_time": 6,
+    "recipe": {
+      "Burger Bun": 1,
+      "Veg Patty": 1,
+      "Cheese Slice": 1,
+      "Lettuce": 0.05
+    }
+  },
+  "M103": {
+    "name": "Masala Fries",
+    "category": "Sides",
+    "price": 90.0,
+    "prep_time": 4,
+    "recipe": {
+      "Potato": 0.25,
+      "Spice Mix": 0.02
+    }
+  },
+  "M104": {
+    "name": "Cold Coffee",
+    "category": "Beverages",
+    "price": 110.0,
+    "prep_time": 3,
+    "recipe": {
+      "Milk": 0.25,
+      "Coffee Powder": 0.02,
+      "Sugar": 0.03
+    }
+  },
+  "M105": {
+    "name": "Grilled Cheese Sandwich",
+    "category": "Sandwiches",
+    "price": 130.0,
+    "prep_time": 5,
+    "recipe": {
+      "Bread": 2,
+      "Cheese Slice": 1,
+      "Butter": 0.02
+    }
+  }
+}
