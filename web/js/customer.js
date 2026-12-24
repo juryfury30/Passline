@@ -624,6 +624,7 @@ export function renderDishDrawer(dishId, ctx) {
         <span style="font-size:.85rem"><span class="pl-star">★</span> <strong>${m.rating || 4.8}</strong> <span class="muted">(${m.review_count || 120} reviews)</span></span>
       </div>
       <p class="muted" style="margin:10px 0 6px;line-height:1.55">${esc(d.description)}</p>
+      ${!d.available && (d.problems || []).length ? `<div class="pl-alert pl-alert--bad" style="font-size:.82rem;margin:12px 0"><span><strong>Unavailable:</strong> ${d.problems.map(esc).join(' ')}</span></div>` : ''}
       ${m.chef_note ? `<div class="pl-alert pl-alert--info" style="font-size:.82rem;margin:12px 0"><span><strong>Chef's note:</strong> ${esc(m.chef_note)}</span></div>` : ''}
 
       ${m.calories ? `
@@ -674,7 +675,7 @@ export function renderDishDrawer(dishId, ctx) {
                   <img src="${esc(p.photo_url)}" alt="${esc(p.name)}" style="width:44px;height:34px;border-radius:6px;object-fit:cover"/>
                   <div><strong style="font-size:.86rem;display:block">${esc(p.name)}</strong><span class="muted num" style="font-size:.76rem">${money(p.price, cur)}</span></div>
                 </div>
-                <button class="btn btn--sm" data-act="cart-inc" data-id="${esc(p.id)}">+ Add</button>
+                <button class="btn btn--sm" data-act="cart-inc" data-id="${esc(p.id)}" ${p.available ? '' : 'disabled'}>${p.available ? '+ Add' : 'Unavailable'}</button>
               </div>
             `).join('')}
           </div>

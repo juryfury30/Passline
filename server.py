@@ -143,6 +143,24 @@ def _dish_cost(dish: dict[str, Any], inventory: dict[str, Any]) -> float:
     return round(cost, 2)
 
 
+def _customer_availability(item: dict[str, Any], inventory: dict[str, Any]) -> tuple[bool, list[str]]:
+    """Mark a dish unavailable on the customer portal if any required ingredient is missing, insufficient, or low."""
+    available, problems = get_dish_availability(item, inventory)
+    all_problems = list(problems)
+    low_set = set(get_low_stock_items(inventory))
+    for ing_name in item.get("recipe", {}):
+        if ing_name in low_set and ing_name in inventory:
+            details = inventory[ing_name]
+            stock = float(details.get("stock", 0))
+            minimum = float(details.get("minimum_stock", 0))
+            unit = details.get("unit", "units")
+            msg = f"{ing_name}: Low stock ({stock:g} {unit} left, minimum {minimum:g} {unit})."
+            if stock > 0 and msg not in all_problems:
+                all_problems.append(msg)
+            available = False
+    return available, all_problems
+
+
 def _enrich_menu(data: dict[str, Any]) -> dict[str, Any]:
     meta = _read_extra(META_FILE, {"dishes": {}}).get("dishes", {})
     reviews = _read_extra(REVIEWS_FILE, [])
@@ -152,8 +170,8 @@ def _enrich_menu(data: dict[str, Any]) -> dict[str, Any]:
 
     enriched = {}
     for item_id, item in data["menu"].items():
-        available, problems = get_dish_availability(item, data["inventory"])
-        portions = get_portions_available(item, data["inventory"])
+        available, problems = _customer_availability(item, data["inventory"])
+        portions = get_portions_available(item, data["inventory"]) if available else 0
         food_cost = _dish_cost(item, data["inventory"])
         price = float(item.get("price", 0))
         margin = round(((price - food_cost) / price) * 100, 1) if price > 0 else 0.0
@@ -209,7 +227,7 @@ def _public_metrics(data: dict[str, Any]) -> dict[str, Any]:
     pending_items = sum(len(q) for q in item_state["queues_by_station"].values())
     active_items = sum(1 for t in item_state["active_by_station"].values() if t is not None)
     ready = sum(1 for o in orders.values() if o.get("status") == "Ready")
-    available_dishes = sum(1 for item in data["menu"].values() if get_dish_availability(item, data["inventory"])[0])
+    available_dishes = sum(1 for item in data["menu"].values() if _customer_availability(item, data["inventory"])[0])
     avg_turnaround = get_average_turnaround_minutes(merged) or 14.2
     loads = item_state["workloads"]
     min_wait = int(min(loads.values())) if loads else 0
@@ -617,6 +635,19 @@ def api_create_order(req: CreateOrderRequest):
             status_code=429,
             detail="The kitchen has too many orders right now. Please try again some other time.",
         )
+
+    # Block customer orders for any dish with missing, insufficient, or low-stock ingredients
+    for item_id, qty in req.cart.items():
+        if int(qty) <= 0:
+            continue
+        menu_item = data["menu"].get(item_id)
+        if menu_item:
+            ok_item, item_problems = _customer_availability(menu_item, data["inventory"])
+            if not ok_item:
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"{menu_item.get('name', item_id)} is currently unavailable ({' '.join(item_problems)})",
+                )
 
     # Temporarily bypass old 20-min surge blocker so Passline OS honors the exact 10/station queue cap
     prev_surge = data["settings"].get("surge_protection_enabled")
