@@ -1,0 +1,73 @@
+/* Menu tools share the heading baseline on wide screens. */
+.menu-head, .dish-heading, .bill-line, .cart-dish {
+  display:flex; align-items:center; gap:12px; overflow-wrap:anywhere;
+}
+.menu-head { flex-wrap:wrap; gap:8px 16px; }
+.menu-head h1, .dish-heading h2, .pickup-status h2 { margin:0; }
+.menu-head h1 { font-size:clamp(32px,3.2vw,48px); line-height:1.1; padding:0; letter-spacing:-.055em; }
+.menu-head span { color:var(--muted); font-size:14px; }
+.st-key-menu_tools { margin-bottom:6px; }
+.st-key-menu_tools [role=radiogroup] { gap:6px; }
+.st-key-menu_tools [role=radiogroup] label {
+  position:relative; margin:0; padding:9px 14px; border:1px solid var(--line);
+  border-radius:30px; cursor:pointer; min-height:42px;
+}
+.st-key-menu_tools [role=radiogroup] label:has(:checked) { background:var(--ink); color:white; border-color:var(--ink); }
+.st-key-menu_tools [role=radiogroup] label:focus-within { outline:3px solid var(--accent); outline-offset:2px; }
+.st-key-menu_tools [role=radiogroup] label > div > div:first-child { display:none; }
+.st-key-menu_tools [role=radiogroup] p { color:inherit; font-size:14px; font-weight:600; }
+
+.st-key-menu_grid {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:36px 24px;
+}
+.food-photo { position:relative; aspect-ratio:1.5; border-radius:14px; overflow:hidden; }
+.food-photo img, .menu-fallback { display:block; width:100%; height:100%; object-fit:cover; }
+.menu-fallback { display:grid; place-items:center; background:var(--lilac); font-size:1.25rem; font-weight:800; }
+.food-photo > span:not(.menu-fallback) {
+  position:absolute; top:14px; left:14px; padding:6px 10px; background:var(--butter);
+  color:var(--ink); border-radius:4px; font-size:13px; font-weight:700;
+}
+.sold img { filter:grayscale(.8); }
+.dish-heading { justify-content:space-between; align-items:start; font-size:20px; margin:14px 0 4px; }
+.dish-heading strong { white-space:nowrap; }
+.dish-heading h2 { padding:0; font-size:clamp(19px,1.6vw,23px); letter-spacing:-.035em; line-height:1.25; }
+.dish-info { font-size:14px; font-weight:600; }
+.dish-copy { margin:6px 0; color:var(--muted); font-size:15px; line-height:1.45; }
+.st-key-menu_grid .dish-copy {
+  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; min-height:2.9em;
+}
+.st-key-menu_grid [data-testid=stHorizontalBlock] { margin-top:auto; }
+
+.cart-dish img, .cart-dish .menu-fallback { width:84px; height:64px; border-radius:8px; object-fit:cover; font-size:12px; }
+.cart-dish b { margin-left:auto; }
+[class*="st-key-line_"] { border-bottom:1px solid var(--line); padding-bottom:16px; }
+.bill-line { justify-content:space-between; padding:8px 0; font-size:15px; }
+.bill-line strong { text-align:right; }
+.bill { border-top:1px solid var(--line); }
+.bill .bill-line:last-child { border-top:1px dashed var(--line); font-size:22px; font-weight:750; margin-top:8px; }
+.pickup-status { background:var(--butter); padding:22px; color:var(--ink); }
+.pickup-status small { font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+.pickup-status[data-stage="Preparing"] { background:var(--lilac); }
+.pickup-status:is([data-stage="Ready"],[data-stage="Completed"]) { background:#c9f2d9; }
+.pickup-status[data-stage="Cancelled"] { background:#ffe1db; }
+.pickup-status ol {
+  display:grid; grid-template-columns:repeat(4,1fr); list-style:none;
+  gap:6px; margin:20px 0 0; padding:0;
+}
+.pickup-status ol li { margin:0; border-top:5px solid; padding-top:6px; font-size:13px; }
+.pickup-status [aria-current] { font-weight:800; }
+.pickup-status [aria-current] ~ li { border-color:#19192733; }
+.pickup-status h2 { font-size:clamp(30px,5vw,56px); letter-spacing:-.05em; padding:6px 0 0; }
+
+@media(max-width:980px) {
+  .st-key-menu_grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 18px; }
+}
+@media(max-width:620px) {
+  .pickup-status { padding:16px; }
+  .pickup-status ol li { font-size:12px; }
+  .st-key-menu_grid { grid-template-columns:minmax(0,1fr); }
+  .st-key-menu_tools [data-testid=stHorizontalBlock]:has(.menu-head) { gap:10px; }
+  .st-key-menu_tools [role=radiogroup] label { padding:8px 10px; }
+  .st-key-menu_tools [role=radiogroup] p { font-size:13px; }
+  .cart-dish img, .cart-dish .menu-fallback { width:58px; height:58px; }
+}

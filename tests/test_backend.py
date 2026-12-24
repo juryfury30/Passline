@@ -1,6 +1,6 @@
 """Small assert-based tests. No testing classes or OOP features are used."""
 
-from copy import deepcopy
+import json
 from pathlib import Path
 import sys
 
@@ -17,11 +17,13 @@ from backend.scheduler import (
     mark_order_ready,
     refresh_pending_etas,
 )
-from backend.storage import load_all_data
+from backend.storage import SAMPLE_DIR, DATA_FILES
 
 
 def fresh_data():
-    return deepcopy(load_all_data())
+    """Use pristine fixtures regardless of orders in the running restaurant."""
+    return {key: json.loads((SAMPLE_DIR / filename).read_text(encoding="utf-8"))
+            for key, filename in DATA_FILES.items()}
 
 
 def test_sample_data_loads():
@@ -29,6 +31,20 @@ def test_sample_data_loads():
     assert len(data["menu"]) >= 5
     assert "Paneer" in data["inventory"]
     assert len(data["stations"]) >= 1
+
+
+def test_new_menu_reserves_shared_stock_and_restores_it_on_cancel():
+    data = fresh_data()
+    cart = {f"M{i}": 1 for i in range(106, 111)}
+    before = {key: item["stock"] for key, item in data["inventory"].items()}
+    success, message, order = place_order(data, "Menu test", cart)
+    assert success, message
+    assert order["subtotal"] == 695
+    for ingredient, amount in {"Cooked Rice": 0.4, "Butter": 0.025, "Sweet Corn": 0.08,
+                               "Curd": 0.16, "Chocolate Brownie": 1}.items():
+        assert data["inventory"][ingredient]["stock"] == round(before[ingredient] - amount, 4)
+    assert cancel_pending_order(data, order["order_id"])[0]
+    assert {key: item["stock"] for key, item in data["inventory"].items()} == before
 
 
 def test_successful_order_deducts_stock():

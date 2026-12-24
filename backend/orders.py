@@ -1,6 +1,8 @@
 """Order creation, complete-cart validation, billing and cancellation."""
 
 from datetime import datetime
+from decimal import Decimal, ROUND_HALF_UP
+from math import isfinite
 
 from backend.scheduler import refresh_pending_etas
 
@@ -18,7 +20,9 @@ def _get_cart_requirements(menu, cart):
             return None, None, 0, 0.0, 0, f"Menu item {item_id} no longer exists."
         try:
             quantity = int(raw_quantity)
-        except (TypeError, ValueError):
+            if isinstance(raw_quantity, bool) or (not isinstance(raw_quantity, str) and raw_quantity != quantity):
+                raise ValueError
+        except (TypeError, ValueError, OverflowError):
             return None, None, 0, 0.0, 0, "Every item quantity must be a whole number."
         if quantity <= 0:
             return None, None, 0, 0.0, 0, "Every item quantity must be at least one."
@@ -29,6 +33,8 @@ def _get_cart_requirements(menu, cart):
             return None, None, 0, 0.0, 0, f"{item.get('name', item_id)} has no recipe configured."
 
         for ingredient_name, amount_per_dish in recipe.items():
+            if not isfinite(float(amount_per_dish)) or float(amount_per_dish) < 0.0001:
+                return None, None, 0, 0.0, 0, f"Invalid recipe quantity for {ingredient_name}."
             needed = float(amount_per_dish) * quantity
             total_requirements[ingredient_name] = (
                 total_requirements.get(ingredient_name, 0.0) + needed
@@ -51,22 +57,25 @@ def _get_cart_requirements(menu, cart):
 
 def calculate_bill(subtotal, requested_service, settings):
     """Calculate surcharge, configurable tax and final bill."""
-    express_surcharge_percent = float(settings.get("express_surcharge_percent", 0))
-    gst_percent = float(settings.get("gst_percent", 0))
-    express_fee = 0.0
+    # Round each payable line to paise before calculating the next one.
+    paise = Decimal("0.01")
+    subtotal = Decimal(str(subtotal)).quantize(paise, rounding=ROUND_HALF_UP)
+    express_surcharge_percent = Decimal(str(settings.get("express_surcharge_percent", 0)))
+    gst_percent = Decimal(str(settings.get("gst_percent", 0)))
+    express_fee = Decimal(0)
     if requested_service == "Express":
-        express_fee = subtotal * express_surcharge_percent / 100
+        express_fee = (subtotal * express_surcharge_percent / 100).quantize(paise, rounding=ROUND_HALF_UP)
 
     taxable_amount = subtotal + express_fee
-    tax_amount = taxable_amount * gst_percent / 100
+    tax_amount = (taxable_amount * gst_percent / 100).quantize(paise, rounding=ROUND_HALF_UP)
     total = taxable_amount + tax_amount
 
     return {
-        "subtotal": round(subtotal, 2),
-        "express_fee": round(express_fee, 2),
-        "gst_percent": gst_percent,
-        "tax_amount": round(tax_amount, 2),
-        "total": round(total, 2),
+        "subtotal": float(subtotal),
+        "express_fee": float(express_fee),
+        "gst_percent": float(gst_percent),
+        "tax_amount": float(tax_amount),
+        "total": float(total),
     }
 
 
@@ -107,12 +116,6 @@ def place_order(data, customer_name, cart, requested_service="Standard"):
     if stock_problems:
         return False, "Order not placed. " + " ".join(stock_problems), None
 
-    # All checks passed. Only now deduct the combined ingredient quantities.
-    for ingredient_name, required_quantity in requirements.items():
-        inventory[ingredient_name]["stock"] = round(
-            float(inventory[ingredient_name]["stock"]) - required_quantity, 4
-        )
-
     bulk_threshold = int(settings.get("bulk_order_threshold", 8))
     if requested_service == "Express":
         tier = "Express"
@@ -125,8 +128,15 @@ def place_order(data, customer_name, cart, requested_service="Standard"):
         priority = 3
 
     bill = calculate_bill(subtotal, requested_service, settings)
-    order_id = str(settings.get("next_order_id", 1001))
-    sequence = int(settings.get("next_sequence", 1))
+    # Older settings backups can predate the most recent orders.
+    last_id = max((int(key) for key in orders if key.isdecimal()), default=0)
+    last_sequence = max((int(order.get("sequence", 0)) for order in orders.values()), default=0)
+    order_id = str(max(int(settings.get("next_order_id", 1001)), last_id + 1))
+    sequence = max(int(settings.get("next_sequence", 1)), last_sequence + 1)
+    for ingredient_name, required_quantity in requirements.items():
+        inventory[ingredient_name]["stock"] = round(
+            float(inventory[ingredient_name]["stock"]) - required_quantity, 4
+        )
     settings["next_order_id"] = int(order_id) + 1
     settings["next_sequence"] = sequence + 1
 
@@ -167,13 +177,12 @@ def cancel_pending_order(data, order_id):
     if order_details.get("status") != "Pending":
         return False, "Only Pending orders can be cancelled and refunded to inventory."
 
-    for ingredient_name, quantity in order_details.get("ingredients_used", {}).items():
-        if ingredient_name in data["inventory"]:
-            data["inventory"][ingredient_name]["stock"] = round(
-                float(data["inventory"][ingredient_name].get("stock", 0))
-                + float(quantity),
-                4,
-            )
+    reserved = order_details.get("ingredients_used", {})
+    if not reserved or not reserved.keys() <= data["inventory"].keys():
+        return False, "Cannot refund every ingredient. Check the inventory before cancelling."
+    for ingredient_name, quantity in reserved.items():
+        ingredient = data["inventory"][ingredient_name]
+        ingredient["stock"] = round(float(ingredient.get("stock", 0)) + float(quantity), 4)
 
     order_details["status"] = "Cancelled"
     order_details["cancelled_at"] = datetime.now().astimezone().isoformat(timespec="seconds")
