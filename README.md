@@ -1,4 +1,7 @@
+<<<<<<< Updated upstream
 [smart_cloud_kitchen_readme.md](https://github.com/user-attachments/files/36790249/smart_cloud_kitchen_readme.md)
+=======
+>>>>>>> Stashed changes
 # 🍳 Smart Cloud Kitchen Management System
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -224,4 +227,8 @@ Follow this 8-step walkthrough to showcase every major feature smoothly:
 5. Transition the order to **Ready**, then **Completed**, demonstrating workload release.
 6. Place an order that drains a low-stock ingredient until the linked dish becomes **Unavailable** on the customer menu.
 7. **Replenish** that ingredient in Inventory and refresh the menu to show the dish return to **Available**.
+<<<<<<< Updated upstream
 8. Open **Analytics** and walk through the popular dishes, daily revenue, ingredient consumption, and station workload charts.
+=======
+8. Open **Analytics** and walk through the popular dishes, daily revenue, ingredient consumption, and station workload charts.
+>>>>>>> Stashed changes
