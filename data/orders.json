@@ -1,0 +1,96 @@
+{
+  "1001": {
+    "order_id": "1001",
+    "customer": "Kobe",
+    "items": {
+      "M101": {
+        "name": "Paneer Tikka Wrap",
+        "quantity": 3,
+        "unit_price": 160.0,
+        "prep_time": 8,
+        "recipe": {
+          "Paneer": 0.15,
+          "Tortilla": 1,
+          "Mint Sauce": 0.03
+        }
+      },
+      "M102": {
+        "name": "Veggie Supreme Burger",
+        "quantity": 4,
+        "unit_price": 140.0,
+        "prep_time": 6,
+        "recipe": {
+          "Burger Bun": 1,
+          "Veg Patty": 1,
+          "Cheese Slice": 1,
+          "Lettuce": 0.05
+        }
+      },
+      "M103": {
+        "name": "Masala Fries",
+        "quantity": 2,
+        "unit_price": 90.0,
+        "prep_time": 4,
+        "recipe": {
+          "Potato": 0.25,
+          "Spice Mix": 0.02
+        }
+      },
+      "M104": {
+        "name": "Cold Coffee",
+        "quantity": 3,
+        "unit_price": 110.0,
+        "prep_time": 3,
+        "recipe": {
+          "Milk": 0.25,
+          "Coffee Powder": 0.02,
+          "Sugar": 0.03
+        }
+      },
+      "M105": {
+        "name": "Grilled Cheese Sandwich",
+        "quantity": 3,
+        "unit_price": 130.0,
+        "prep_time": 5,
+        "recipe": {
+          "Bread": 2,
+          "Cheese Slice": 1,
+          "Butter": 0.02
+        }
+      }
+    },
+    "ingredients_used": {
+      "Paneer": 0.44999999999999996,
+      "Tortilla": 3.0,
+      "Mint Sauce": 0.09,
+      "Burger Bun": 4.0,
+      "Veg Patty": 4.0,
+      "Cheese Slice": 7.0,
+      "Lettuce": 0.2,
+      "Potato": 0.5,
+      "Spice Mix": 0.04,
+      "Milk": 0.75,
+      "Coffee Powder": 0.06,
+      "Sugar": 0.09,
+      "Bread": 6.0,
+      "Butter": 0.06
+    },
+    "total_units": 15,
+    "tier": "Express",
+    "priority": 1,
+    "sequence": 1,
+    "subtotal": 1940.0,
+    "express_fee": 194.0,
+    "gst_percent": 5.0,
+    "tax_amount": 106.7,
+    "total": 2240.7,
+    "prep_minutes": 80,
+    "eta_minutes": 80,
+    "status": "Completed",
+    "station": "Station 1",
+    "created_at": "2026-12-08T21:32:33+05:30",
+    "started_at": "2026-12-08T21:35:35+05:30",
+    "ready_at": "2026-12-08T21:36:02+05:30",
+    "completed_at": "2026-12-08T21:36:07+05:30"
+  }
+}

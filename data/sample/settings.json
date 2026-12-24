@@ -1,0 +1,9 @@
+{
+  "gst_percent": 5.0,
+  "express_surcharge_percent": 10.0,
+  "bulk_order_threshold": 8,
+  "bottleneck_minutes": 20,
+  "currency_symbol": "₹",
+  "next_order_id": 1001,
+  "next_sequence": 1
+}
