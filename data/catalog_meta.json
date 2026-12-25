@@ -924,7 +924,7 @@
       ],
       "discount_percent": 12,
       "badge": "Save 12%",
-      "image": "/static/dishes/M101.jpg"
+      "image": "/static/combos/combo_classic.jpg"
     },
     {
       "id": "combo_fire",
@@ -938,7 +938,7 @@
       ],
       "discount_percent": 15,
       "badge": "Best Value · 15% off",
-      "image": "/static/dishes/M106.jpg"
+      "image": "/static/combos/combo_fire.jpg"
     },
     {
       "id": "combo_late",
@@ -951,7 +951,7 @@
       ],
       "discount_percent": 12,
       "badge": "After-hours pick",
-      "image": "/static/dishes/M107.jpg"
+      "image": "/static/combos/combo_late.jpg"
     }
   ],
   "editorial": [

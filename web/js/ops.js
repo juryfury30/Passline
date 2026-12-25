@@ -14,7 +14,8 @@ export const opsState = {
   invGroup: 'All',
   invSearch: '',
   invView: 'grid', // grid | table
-  stepOverrides: {}, // orderId -> manual step index
+  stepOverrides: {}, // taskId -> manual step index
+  taskStartTicks: {}, // taskId -> opsState.tick when first observed
   tick: 0,
   data: null,
 };
@@ -704,28 +705,68 @@ function currentTaskStepInfo(s, task) {
   const dishId = task.item_id || 'M101';
   const steps = getDishSteps(s, dishId);
   const totalSec = steps.reduce((acc, st) => acc + Number(st.seconds || 14), 0);
-  const override = opsState.stepOverrides[task.task_id];
+  const taskId = String(task.task_id || '');
+  if (!(taskId in opsState.taskStartTicks)) {
+    opsState.taskStartTicks[taskId] = opsState.tick;
+  }
+
+  const override = opsState.stepOverrides[taskId];
   let stepIdx = 0;
   let pct = 0;
+  let done = false;
 
   if (typeof override === 'number') {
     stepIdx = Math.max(0, Math.min(steps.length - 1, override));
-    pct = Math.round(((stepIdx + 0.65) / steps.length) * 100);
-  } else {
-    const seed = String(task.task_id || '').split('').reduce((a, c) => a + c.charCodeAt(0), 0);
-    const cursor = (opsState.tick + seed * 7) % totalSec;
-    let acc = 0;
-    for (let i = 0; i < steps.length; i++) {
-      const dur = Number(steps[i].seconds || 14);
-      if (cursor < acc + dur) {
-        stepIdx = i;
-        pct = Math.round(((acc + (cursor - acc)) / totalSec) * 100);
-        break;
+    const priorSec = steps.slice(0, stepIdx).reduce((acc, st) => acc + Number(st.seconds || 14), 0);
+    const curSec = Number(steps[stepIdx].seconds || 14);
+    const elapsedSinceOverride = Math.max(0, opsState.tick - (opsState.taskStartTicks[taskId] ?? opsState.tick));
+    const cursor = priorSec + elapsedSinceOverride;
+    if (cursor >= totalSec) {
+      done = true;
+      stepIdx = steps.length - 1;
+      pct = 100;
+    } else if (cursor >= priorSec + curSec) {
+      // Advance naturally through remaining steps without looping
+      let acc = 0;
+      for (let i = 0; i < steps.length; i++) {
+        const dur = Number(steps[i].seconds || 14);
+        if (cursor < acc + dur) {
+          stepIdx = i;
+          pct = Math.round((cursor / totalSec) * 100);
+          break;
+        }
+        acc += dur;
       }
-      acc += dur;
+    } else {
+      pct = Math.round((cursor / totalSec) * 100);
+    }
+  } else {
+    const cursor = Math.max(0, opsState.tick - opsState.taskStartTicks[taskId]);
+    if (cursor >= totalSec) {
+      done = true;
+      stepIdx = steps.length - 1;
+      pct = 100;
+    } else {
+      let acc = 0;
+      for (let i = 0; i < steps.length; i++) {
+        const dur = Number(steps[i].seconds || 14);
+        if (cursor < acc + dur) {
+          stepIdx = i;
+          pct = Math.round((cursor / totalSec) * 100);
+          break;
+        }
+        acc += dur;
+      }
     }
   }
-  return { firstDishId: dishId, steps, stepIdx, activeStep: steps[stepIdx], pct: Math.max(8, Math.min(99, pct)) };
+  return {
+    firstDishId: dishId,
+    steps,
+    stepIdx,
+    activeStep: steps[stepIdx],
+    pct: done ? 100 : Math.max(8, Math.min(99, pct)),
+    done,
+  };
 }
 
 export function patchStationsLive() {
@@ -740,7 +781,9 @@ export function patchStationsLive() {
       const chef = info.chef || name;
       if (task) {
         const stepData = currentTaskStepInfo(s, task);
-        return `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
+        return stepData.done
+          ? `${chef}: Ready to pass (${task.name} · #${task.order_id})`
+          : `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
       }
       return `${chef}: Idle — ready for orders`;
     });
@@ -766,21 +809,27 @@ export function patchStationsLive() {
 
     const capEl = bayEl.querySelector('.pl-stage-caption');
     if (capEl) {
-      capEl.innerHTML = `<span class="pl-dot-live" style="background:var(--ember-bright)"></span> <strong>Step ${primaryInfo.stepIdx + 1}/${primaryInfo.steps.length}: ${esc(primaryInfo.activeStep.title)}</strong> — ${esc(primaryInfo.activeStep.detail)}`;
+      capEl.innerHTML = primaryInfo.done
+        ? `<span class="pl-dot-live" style="background:var(--ok)"></span> <strong>All ${primaryInfo.steps.length} steps complete</strong> — Press Item Ready to serve!`
+        : `<span class="pl-dot-live" style="background:var(--ember-bright)"></span> <strong>Step ${primaryInfo.stepIdx + 1}/${primaryInfo.steps.length}: ${esc(primaryInfo.activeStep.title)}</strong> — ${esc(primaryInfo.activeStep.detail)}`;
     }
 
     const tEl = bayEl.querySelector(`.pl-bay-ticket[data-order="${CSS.escape(String(task.task_id))}"]`);
     if (!tEl) return;
     tEl.querySelectorAll('.pl-step-pill').forEach((pill, idx) => {
-      pill.classList.toggle('is-done', idx < primaryInfo.stepIdx);
-      pill.classList.toggle('is-active', idx === primaryInfo.stepIdx);
+      const pillDone = primaryInfo.done || idx < primaryInfo.stepIdx;
+      pill.classList.toggle('is-done', pillDone);
+      pill.classList.toggle('is-active', !primaryInfo.done && idx === primaryInfo.stepIdx);
       const numEl = pill.querySelector('.num');
-      if (numEl) numEl.textContent = idx < primaryInfo.stepIdx ? '✓' : String(idx + 1);
+      if (numEl) numEl.textContent = pillDone ? '✓' : String(idx + 1);
     });
     const barFill = tEl.querySelector('.pl-prep-bar i');
-    if (barFill) barFill.style.width = `${primaryInfo.pct}%`;
+    if (barFill) {
+      barFill.style.width = `${primaryInfo.pct}%`;
+      barFill.style.background = primaryInfo.done ? 'var(--ok)' : '';
+    }
     const nextBtn = tEl.querySelector('.pl-next-step-btn');
-    const onFinal = primaryInfo.stepIdx === primaryInfo.steps.length - 1;
+    const onFinal = primaryInfo.done || primaryInfo.stepIdx === primaryInfo.steps.length - 1;
     if (nextBtn) {
       nextBtn.hidden = onFinal;
       if (!onFinal) {
@@ -806,7 +855,9 @@ function renderStations(s) {
     const chef = info.chef || name;
     if (task) {
       const stepData = currentTaskStepInfo(s, task);
-      return `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
+      return stepData.done
+        ? `${chef}: Ready to pass (${task.name} · #${task.order_id})`
+        : `${chef}: ${stepData.activeStep.title} (${task.name} · #${task.order_id})`;
     }
     return `${chef}: Idle — ready for orders`;
   });
@@ -853,7 +904,7 @@ function renderStations(s) {
         const sceneAction = primaryInfo ? primaryInfo.activeStep.action : 'idle';
         const techLabel = primaryInfo ? actionLabel(primaryInfo.activeStep.action) : 'Empty · Ready';
         const dishObj = task ? s.menu?.[task.item_id] : null;
-        const onFinal = primaryInfo ? primaryInfo.stepIdx === primaryInfo.steps.length - 1 : false;
+        const onFinal = primaryInfo ? (primaryInfo.done || primaryInfo.stepIdx === primaryInfo.steps.length - 1) : false;
 
         return `
           <article class="pl-bay ${isFiring ? 'is-firing' : 'is-idle'} ${isOver ? 'is-over' : ''}" data-station="${esc(name)}">
@@ -869,7 +920,9 @@ function renderStations(s) {
               <div class="pl-bay-stage-svg" data-action="${esc(sceneAction)}">${stationSceneSvg(sceneAction, isFiring)}</div>
               <div class="pl-stage-caption">
                 ${primaryInfo
-                  ? `<span class="pl-dot-live" style="background:var(--ember-bright)"></span> <strong>Step ${primaryInfo.stepIdx + 1}/${primaryInfo.steps.length}: ${esc(primaryInfo.activeStep.title)}</strong> — ${esc(primaryInfo.activeStep.detail)}`
+                  ? primaryInfo.done
+                    ? `<span class="pl-dot-live" style="background:var(--ok)"></span> <strong>All ${primaryInfo.steps.length} steps complete</strong> — Press Item Ready to serve!`
+                    : `<span class="pl-dot-live" style="background:var(--ember-bright)"></span> <strong>Step ${primaryInfo.stepIdx + 1}/${primaryInfo.steps.length}: ${esc(primaryInfo.activeStep.title)}</strong> — ${esc(primaryInfo.activeStep.detail)}`
                   : `<span class="muted">${esc(standbyNote(info.specialty || ''))}</span>`
                 }
               </div>
@@ -898,15 +951,18 @@ function renderStations(s) {
                   </div>
 
                   <div class="pl-step-rail">
-                    ${primaryInfo.steps.map((st, idx) => `
-                      <button class="pl-step-pill ${idx < primaryInfo.stepIdx ? 'is-done' : idx === primaryInfo.stepIdx ? 'is-active' : ''}" data-act="set-step" data-id="${esc(task.task_id)}" data-step="${idx}" title="${esc(st.detail)}">
-                        <span class="num">${idx < primaryInfo.stepIdx ? '✓' : idx + 1}</span>
+                    ${primaryInfo.steps.map((st, idx) => {
+                      const pillDone = primaryInfo.done || idx < primaryInfo.stepIdx;
+                      return `
+                      <button class="pl-step-pill ${pillDone ? 'is-done' : idx === primaryInfo.stepIdx ? 'is-active' : ''}" data-act="set-step" data-id="${esc(task.task_id)}" data-step="${idx}" title="${esc(st.detail)}">
+                        <span class="num">${pillDone ? '✓' : idx + 1}</span>
                         <span>${esc(st.title)}</span>
                       </button>
-                    `).join('')}
+                    `;
+                    }).join('')}
                   </div>
 
-                  <div class="pl-prep-bar" style="margin:10px 0 11px"><i style="width:${primaryInfo.pct}%"></i></div>
+                  <div class="pl-prep-bar" style="margin:10px 0 11px"><i style="width:${primaryInfo.pct}%${primaryInfo.done ? ';background:var(--ok)' : ''}"></i></div>
                   <div style="display:flex;gap:8px">
                     <button class="btn btn--sm pl-next-step-btn" style="flex:1" data-act="set-step" data-id="${esc(task.task_id)}" data-step="${Math.min(primaryInfo.steps.length - 1, primaryInfo.stepIdx + 1)}" ${onFinal ? 'hidden' : ''}>Next: ${esc(primaryInfo.steps[Math.min(primaryInfo.steps.length - 1, primaryInfo.stepIdx + 1)].title)} →</button>
                     <button class="btn btn--primary btn--sm pl-ready-step-btn" style="flex:${onFinal ? '1' : '0 0 auto'}" data-act="task-ready" data-id="${esc(task.task_id)}">${icon('check', 14)} ${onFinal ? 'Item Ready → Next' : 'Item Ready'}</button>

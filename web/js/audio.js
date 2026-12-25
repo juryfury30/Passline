@@ -93,14 +93,78 @@ export function soundOrderReady() {
   });
 }
 
-export function soundOrderCompleted() {
+export function soundServiceBell() {
   if (!audioState.sfxOn) return;
   const ctx = ensureCtx();
-  if (!ctx) return;
+  if (!ctx || !_sfxGain) return;
   const t = ctx.currentTime;
-  [587.33, 739.99, 880.0].forEach((f, i) => {
-    playTone(f, t + i * 0.06, 0.55, 'sine', 0.22, _sfxGain);
+
+  // Brief metallic striker transient (plunger hitting the brass dome)
+  const clickLen = Math.floor(ctx.sampleRate * 0.015);
+  const buffer = ctx.createBuffer(1, clickLen, ctx.sampleRate);
+  const data = buffer.getChannelData(0);
+  for (let i = 0; i < clickLen; i++) {
+    data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (clickLen * 0.22));
+  }
+  const noise = ctx.createBufferSource();
+  noise.buffer = buffer;
+  const bp = ctx.createBiquadFilter();
+  bp.type = 'bandpass';
+  bp.frequency.setValueAtTime(5200, t);
+  bp.Q.setValueAtTime(2.5, t);
+  const clickGain = ctx.createGain();
+  clickGain.gain.setValueAtTime(0.45, t);
+  noise.connect(bp);
+  bp.connect(clickGain);
+  clickGain.connect(_sfxGain);
+  noise.start(t);
+
+  // Inharmonic brass bell partials for an authentic hotel desk "DING!"
+  const base = 1864.66; // bright brass bell fundamental (~Bb6)
+  const partials = [
+    [1.0, 0.42, 2.2],
+    [1.004, 0.16, 2.0],  // subtle shimmering beat
+    [2.0, 0.18, 1.3],
+    [2.76, 0.14, 0.85],
+    [4.07, 0.09, 0.5],
+    [5.4, 0.05, 0.3],
+  ];
+  partials.forEach(([ratio, peak, dur]) => {
+    const osc = ctx.createOscillator();
+    const g = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(base * ratio, t);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(peak, t + 0.003);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(g);
+    g.connect(_sfxGain);
+    osc.start(t);
+    osc.stop(t + dur + 0.05);
   });
+}
+
+let _orderCompletedAudio = null;
+
+export function soundOrderCompleted() {
+  if (!audioState.sfxOn) return;
+  try {
+    if (!_orderCompletedAudio) {
+      _orderCompletedAudio = new Audio('/static/audio/order-completed.mp3');
+      _orderCompletedAudio.preload = 'auto';
+      _orderCompletedAudio.volume = 0.85;
+    }
+    const clip = _orderCompletedAudio.cloneNode(true);
+    clip.volume = _orderCompletedAudio.volume;
+    clip.play().catch(() => {});
+  } catch {
+    const ctx = ensureCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime;
+    [587.33, 739.99, 880.0].forEach((f, i) => {
+      playTone(f, t + i * 0.06, 0.55, 'sine', 0.22, _sfxGain);
+    });
+  }
 }
 
 export function soundExpressAlert() {

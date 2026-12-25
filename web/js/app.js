@@ -8,6 +8,7 @@ import {
   soundOrderConfirmed,
   soundOrderPlaced,
   soundOrderReady,
+  soundServiceBell,
   soundStepTick,
   startJazz,
   toggleJazz,
@@ -535,9 +536,11 @@ document.addEventListener('click', async (e) => {
       if (actEl.disabled) return;
       actEl.disabled = true;
       try {
-        const r = await api.markTaskReady(actEl.dataset.id);
-        if (r.info?.order_ready) soundOrderReady();
-        else soundOrderConfirmed();
+        const tid = actEl.dataset.id;
+        const r = await api.markTaskReady(tid);
+        delete opsState.stepOverrides[tid];
+        delete opsState.taskStartTicks[tid];
+        soundServiceBell();
         toast(r.message, 'ok');
         await loadOps();
         return renderRoute();
@@ -611,6 +614,7 @@ document.addEventListener('click', async (e) => {
     }
     if (act === 'set-step') {
       opsState.stepOverrides[actEl.dataset.id] = Number(actEl.dataset.step);
+      opsState.taskStartTicks[actEl.dataset.id] = opsState.tick;
       soundStepTick();
       patchStationsLive();
       return;
